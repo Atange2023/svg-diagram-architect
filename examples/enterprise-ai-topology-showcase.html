@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>制造与供应链企业 AI 全场景系统拓扑图</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #F4F5F7;
+    color: #1F2329;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    -webkit-font-smoothing: antialiased;
+  }
+  .topbar {
+    width: 100%;
+    max-width: 1440px;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand { font-size: 14px; font-weight: 600; color: #1F2329; }
+  .tabs {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    background: #E8EAEF;
+    padding: 4px;
+    border-radius: 8px;
+  }
+  .tab-btn {
+    border: none;
+    background: transparent;
+    color: #5A606B;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 500;
+    padding: 6px 13px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .tab-btn.active {
+    background: #FFFFFF;
+    color: #1F2329;
+    font-weight: 600;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  }
+  .stage {
+    width: 100%;
+    max-width: 1440px;
+    padding: 0 24px 36px;
+  }
+  .diagram-frame {
+    display: none;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #FFFFFF;
+    border: 1px solid #E2E5EB;
+    border-radius: 12px;
+    box-shadow: 0 12px 36px rgba(15, 23, 42, 0.07);
+    overflow: hidden;
+  }
+  .diagram-frame.active { display: block; }
+  .diagram-frame svg { width: 100%; height: 100%; display: block; }
+
+  /* Full-bleed 1920x1080 export mode */
+  html.export body { background: #FFFFFF; overflow: hidden; }
+  html.export .topbar { display: none !important; }
+  html.export .stage { max-width: none; width: 1920px; height: 1080px; padding: 0; }
+  html.export .diagram-frame { width: 1920px; height: 1080px; border: none; border-radius: 0; box-shadow: none; }
+</style>
+</head>
+<body>
+
+<nav class="topbar" aria-label="拓扑图视图切换">
+  <div class="brand">制造与供应链企业 AI 全场景系统拓扑图</div>
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showSlide(1)">总图 · 三次第演进金字塔</button>
+    <button class="tab-btn" onclick="showSlide(2)">图 1 · 第一次第（制造与办公底座）</button>
+    <button class="tab-btn" onclick="showSlide(3)">图 2 · 第二次第（B2B 营销飞轮）</button>
+    <button class="tab-btn" onclick="showSlide(4)">图 3 · 第三次第（六大盲点咬合拓扑）</button>
+  </div>
+</nav>
+
+<main class="stage">
+
+  <!-- ==================== SLIDE 1: 3-TIER TRAPEZOID PYRAMID MASTER TOPOLOGY ==================== -->
+  <div class="diagram-frame active" id="slide-1">
+    <svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="dots1" width="28" height="28" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1.1" fill="#E4E7ED"/>
+        </pattern>
+        <filter id="sh1" x="-8%" y="-8%" width="116%" height="122%">
+          <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.06"/>
+        </filter>
+        <linearGradient id="g-tier3" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#FDF2E6"/>
+          <stop offset="100%" stop-color="#FBE3C6"/>
+        </linearGradient>
+        <linearGradient id="g-tier2" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#E8F6F3"/>
+          <stop offset="100%" stop-color="#D2EFE9"/>
+        </linearGradient>
+        <linearGradient id="g-tier1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#ECF3FD"/>
+          <stop offset="100%" stop-color="#D7E7FB"/>
+        </linearGradient>
+        <marker id="arr-o1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D9730D"/>
+        </marker>
+        <marker id="arr-g1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0F7B6C"/>
+        </marker>
+        <marker id="arr-b1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2374E1"/>
+        </marker>
+        <marker id="arr-up1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1F2329"/>
+        </marker>
+      </defs>
+
+      <rect width="1600" height="900" fill="#FFFFFF"/>
+      <rect width="1600" height="900" fill="url(#dots1)"/>
+
+      <!-- Header -->
+      <text x="64" y="64" font-size="34" font-weight="700" fill="#1F2329" letter-spacing="-0.5">制造与供应链企业 AI 全场景演进总拓扑</text>
+      <text x="64" y="96" font-size="16" fill="#5A606B">沿中国实体企业“先强基、再开源、后守利”的三阶成长路线，构建完整 AI 场景池</text>
+      <line x1="64" y1="116" x2="1536" y2="116" stroke="#E2E5EB" stroke-width="1.5"/>
+
+      <!-- Left Upward Evolution Axis -->
+      <line x1="104" y1="726" x2="104" y2="178" stroke="#1F2329" stroke-width="2.5" marker-end="url(#arr-up1)"/>
+      <circle cx="104" cy="645" r="7" fill="#2374E1"/>
+      <circle cx="104" cy="465" r="7" fill="#0F7B6C"/>
+      <circle cx="104" cy="278" r="7" fill="#D9730D"/>
+      <text x="82" y="465" font-size="15" font-weight="700" fill="#1F2329" text-anchor="middle" transform="rotate(-90 82 465)" letter-spacing="4">企业实际成长演进路线（先 1 → 再 2 → 再 3）</text>
+
+      <!-- CENTER-LEFT: 3-TIER TRAPEZOID PYRAMID -->
+      <!-- Tier 3 Top Trapezoid (x center = 490) -->
+      <polygon points="365,165 615,165 695,355 285,355" fill="url(#g-tier3)" stroke="#D9730D" stroke-width="2.2" filter="url(#sh1)"/>
+      <rect x="402" y="184" width="176" height="26" rx="13" fill="#D9730D"/>
+      <text x="490" y="202" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">第三次第 · 暗利护城河</text>
+      <text x="490" y="246" font-size="23" font-weight="700" fill="#1F2329" text-anchor="middle">经营韧性与隐形利润中枢族</text>
+      <text x="490" y="278" font-size="14.5" fill="#7A440C" text-anchor="middle">民营企业家最常忽视的六大高利润盲点</text>
+      <text x="490" y="314" font-size="13.5" font-weight="600" fill="#9A530C" text-anchor="middle">守住利润 · 应对出海合规 · 沉淀组织能力</text>
+
+      <!-- Tier 2 Middle Trapezoid -->
+      <polygon points="274,375 706,375 786,555 194,555" fill="url(#g-tier2)" stroke="#0F7B6C" stroke-width="2.2" filter="url(#sh1)"/>
+      <rect x="402" y="394" width="176" height="26" rx="13" fill="#0F7B6C"/>
+      <text x="490" y="412" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">第二次第 · 开源扩利层</text>
+      <text x="490" y="456" font-size="24" font-weight="700" fill="#1F2329" text-anchor="middle">企业间（B2B）营销增长引擎族</text>
+      <text x="490" y="488" font-size="14.5" fill="#0C5B50" text-anchor="middle">基础较好、追求高毛利订单与份额突破的进阶路径</text>
+      <text x="490" y="522" font-size="13.5" font-weight="600" fill="#0F7B6C" text-anchor="middle">品牌 FAB · 2026 合规 GEO · Leads 漏斗 · 红蓝对抗</text>
+
+      <!-- Tier 1 Base Trapezoid -->
+      <polygon points="183,575 797,575 875,745 105,745" fill="url(#g-tier1)" stroke="#2374E1" stroke-width="2.2" filter="url(#sh1)"/>
+      <rect x="402" y="594" width="176" height="26" rx="13" fill="#2374E1"/>
+      <text x="490" y="612" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">第一次第 · 强基提效层</text>
+      <text x="490" y="656" font-size="24" font-weight="700" fill="#1F2329" text-anchor="middle">制造与办公底座族</text>
+      <text x="490" y="688" font-size="14.5" fill="#1B4D96" text-anchor="middle">传统实业家最先启动的产线、工艺与日常办公基本盘</text>
+      <text x="490" y="720" font-size="13.5" font-weight="600" fill="#2374E1" text-anchor="middle">研发工艺数智化 · 黑灯工厂/预测维护 · 办公自动化</text>
+
+      <!-- Curved Bezier Connectors from Pyramid Tiers to Right Mapping Panels -->
+      <path d="M 655 260 C 745 260, 790 250, 898 250" fill="none" stroke="#D9730D" stroke-width="2.2" marker-end="url(#arr-o1)"/>
+      <path d="M 746 465 C 810 465, 845 465, 898 465" fill="none" stroke="#0F7B6C" stroke-width="2.2" marker-end="url(#arr-g1)"/>
+      <path d="M 836 660 C 865 660, 880 660, 898 660" fill="none" stroke="#2374E1" stroke-width="2.2" marker-end="url(#arr-b1)"/>
+
+      <!-- RIGHT PANEL 3: Six Blind-Spot Pools -->
+      <rect x="910" y="162" width="626" height="193" rx="14" fill="#FFFFFF" stroke="#F3C08C" stroke-width="1.6" filter="url(#sh1)"/>
+      <text x="936" y="196" font-size="16" font-weight="700" fill="#D9730D">六大盲点分池（与营销链严密时序咬合）</text>
+      <!-- 6 compact pills -->
+      <rect x="936" y="212" width="182" height="44" rx="8" fill="#FDF3E8"/>
+      <text x="950" y="239" font-size="14" font-weight="600" fill="#1F2329">A. 招投标与交付</text>
+      <rect x="1132" y="212" width="182" height="44" rx="8" fill="#FDF3E8"/>
+      <text x="1146" y="239" font-size="14" font-weight="600" fill="#1F2329">B. 采购与库存降本</text>
+      <rect x="1328" y="212" width="184" height="44" rx="8" fill="#FDF3E8"/>
+      <text x="1342" y="239" font-size="14" font-weight="600" fill="#1F2329">C. 全面质量与售后</text>
+
+      <rect x="936" y="268" width="182" height="44" rx="8" fill="#FDF3E8"/>
+      <text x="950" y="295" font-size="14" font-weight="600" fill="#1F2329">D. 出海合规与 ESG</text>
+      <rect x="1132" y="268" width="182" height="44" rx="8" fill="#FDF3E8"/>
+      <text x="1146" y="295" font-size="14" font-weight="600" fill="#1F2329">E. 业财经营驾驶舱</text>
+      <rect x="1328" y="268" width="184" height="44" rx="8" fill="#FDF3E8"/>
+      <text x="1342" y="295" font-size="14" font-weight="600" fill="#1F2329">F. 人才与 KPI 激励</text>
+      <text x="936" y="338" font-size="13" fill="#5A606B">配套工具：《工具二 · 六大盲点隐形利润诊断与排兵器》</text>
+
+      <!-- RIGHT PANEL 2: Marketing 8-Link Engine -->
+      <rect x="910" y="375" width="626" height="180" rx="14" fill="#FFFFFF" stroke="#8AD0C6" stroke-width="1.6" filter="url(#sh1)"/>
+      <text x="936" y="409" font-size="16" font-weight="700" fill="#0F7B6C">企业间（B2B）营销全链路 8 环闭环</text>
+      <rect x="936" y="426" width="182" height="68" rx="8" fill="#EAF6F4"/>
+      <text x="950" y="454" font-size="14" font-weight="700" fill="#0F7B6C">前端表达（1–4 环）</text>
+      <text x="950" y="478" font-size="13" fill="#1F2329">品牌·品宣·FAB·GEO</text>
+
+      <rect x="1132" y="426" width="182" height="68" rx="8" fill="#EAF6F4"/>
+      <text x="1146" y="454" font-size="14" font-weight="700" fill="#0F7B6C">中端承接（5–6 环）</text>
+      <text x="1146" y="478" font-size="13" fill="#1F2329">Leads 轻 CRM·漏斗</text>
+
+      <rect x="1328" y="426" width="184" height="68" rx="8" fill="#EAF6F4"/>
+      <text x="1342" y="454" font-size="14" font-weight="700" fill="#0F7B6C">后端转化（7–8 环）</text>
+      <text x="1342" y="478" font-size="13" fill="#1F2329">红蓝陪练·老客复购</text>
+      <text x="936" y="532" font-size="13" fill="#5A606B">配套工具：《会前预诊断》+《火锅式服务自选菜单》+ WorkBuddy / 豆包工作</text>
+
+      <!-- RIGHT PANEL 1: Production & Office Foundation -->
+      <rect x="910" y="575" width="626" height="170" rx="14" fill="#FFFFFF" stroke="#9BC2F5" stroke-width="1.6" filter="url(#sh1)"/>
+      <text x="936" y="609" font-size="16" font-weight="700" fill="#2374E1">对标国资委 100 项央企高价值场景标准</text>
+      <rect x="936" y="626" width="182" height="62" rx="8" fill="#EDF4FD"/>
+      <text x="950" y="652" font-size="14" font-weight="700" fill="#2374E1">研发工艺</text>
+      <text x="950" y="674" font-size="12.5" fill="#1F2329">AI4S · 机理仿真</text>
+
+      <rect x="1132" y="626" width="182" height="62" rx="8" fill="#EDF4FD"/>
+      <text x="1146" y="652" font-size="14" font-weight="700" fill="#2374E1">黑灯工厂</text>
+      <text x="1146" y="674" font-size="12.5" fill="#1F2329">AI 主操 · 视觉质检</text>
+
+      <rect x="1328" y="626" width="184" height="62" rx="8" fill="#EDF4FD"/>
+      <text x="1342" y="652" font-size="14" font-weight="700" fill="#2374E1">办公自动化</text>
+      <text x="1342" y="674" font-size="12.5" fill="#1F2329">纪要 · 跨表汇总</text>
+      <text x="936" y="724" font-size="13" fill="#5A606B">配套工具：《工具一 · 高价值场景立项六维体检卡尺》</text>
+
+      <!-- Bottom Foundation Governance Bar -->
+      <rect x="64" y="782" width="1472" height="76" rx="12" fill="#1F2329"/>
+      <text x="98" y="814" font-size="13" font-weight="700" fill="#8AB4F8">统一落地四条硬标尺</text>
+      <text x="98" y="840" font-size="14.5" fill="#FFFFFF">① 切开干活与等待损耗</text>
+      <text x="410" y="840" font-size="14.5" fill="#FFFFFF">② 不碰 ERP · 脱敏表先行</text>
+      <text x="750" y="840" font-size="14.5" fill="#FFFFFF">③ 划清 A2A 草稿与 HAH 签批边界</text>
+      <text x="1150" y="840" font-size="14.5" fill="#FFFFFF">④ 3 道反例测试验收放行</text>
+    </svg>
+  </div>
+
+  <!-- ==================== SLIDE 2: TIER 1 DUAL-CORE ARCHITECTURE TOPOLOGY ==================== -->
+  <div class="diagram-frame" id="slide-2">
+    <svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="dots2" width="28" height="28" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1.1" fill="#E4E7ED"/>
+        </pattern>
+        <filter id="sh2" x="-8%" y="-8%" width="116%" height="122%">
+          <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.06"/>
+        </filter>
+        <marker id="arr-b2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2374E1"/>
+        </marker>
+        <marker id="arr-p2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#6940A5"/>
+        </marker>
+        <marker id="arr-g2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0F7B6C"/>
+        </marker>
+      </defs>
+
+      <rect width="1600" height="900" fill="#FFFFFF"/>
+      <rect width="1600" height="900" fill="url(#dots2)"/>
+
+      <!-- Header -->
+      <text x="64" y="64" font-size="34" font-weight="700" fill="#1F2329" letter-spacing="-0.5">第一次第拓扑：制造与办公底座族（大小模型双核协同）</text>
+      <text x="64" y="96" font-size="16" fill="#5A606B">物理世界机理精度与知识流程编排严格分工，经安全闸门把关后向第二次第输送证据资产</text>
+      <line x1="64" y1="116" x2="1536" y2="116" stroke="#E2E5EB" stroke-width="1.5"/>
+
+      <!-- Column Labels -->
+      <text x="225" y="158" font-size="14" font-weight="700" fill="#5A606B" text-anchor="middle">INPUT · 企业源头数据与工况</text>
+      <text x="745" y="158" font-size="14" font-weight="700" fill="#2374E1" text-anchor="middle">DUAL-CORE ENGINE · 大小模型双核协同</text>
+      <text x="1085" y="158" font-size="14" font-weight="700" fill="#D9383A" text-anchor="middle">GATE · 安全闸门</text>
+      <text x="1370" y="158" font-size="14" font-weight="700" fill="#0F7B6C" text-anchor="middle">OUTPUT · 业务价值输出</text>
+
+      <!-- LEFT: 3 Input Nodes -->
+      <rect x="68" y="190" width="314" height="148" rx="14" fill="#FFFFFF" stroke="#C5B0E4" stroke-width="2" filter="url(#sh2)"/>
+      <rect x="92" y="212" width="118" height="26" rx="13" fill="#F3EEF9"/>
+      <text x="151" y="230" font-size="13" font-weight="700" fill="#6940A5" text-anchor="middle">研发与工艺源</text>
+      <text x="92" y="268" font-size="19" font-weight="700" fill="#1F2329">研发及工艺数智化</text>
+      <text x="92" y="298" font-size="14" fill="#5A606B">配方实验 · 历史图纸 · 失效分析</text>
+      <text x="92" y="320" font-size="13" fill="#8C939E">解决试错周期长、查资料慢</text>
+
+      <rect x="68" y="378" width="314" height="148" rx="14" fill="#FFFFFF" stroke="#9BC2F5" stroke-width="2" filter="url(#sh2)"/>
+      <rect x="92" y="400" width="118" height="26" rx="13" fill="#EDF4FD"/>
+      <text x="151" y="418" font-size="13" font-weight="700" fill="#2374E1" text-anchor="middle">车间与设备源</text>
+      <text x="92" y="456" font-size="19" font-weight="700" fill="#1F2329">智能制造与黑灯工厂</text>
+      <text x="92" y="486" font-size="14" fill="#5A606B">温压传感 · 工业相机 · 动设备日志</text>
+      <text x="92" y="508" font-size="13" fill="#8C939E">解决单耗高、人眼漏检、非计划停机</text>
+
+      <rect x="68" y="566" width="314" height="148" rx="14" fill="#FFFFFF" stroke="#D8DCE2" stroke-width="2" filter="url(#sh2)"/>
+      <rect x="92" y="588" width="118" height="26" rx="13" fill="#F4F5F7"/>
+      <text x="151" y="606" font-size="13" font-weight="700" fill="#5A606B" text-anchor="middle">日常办公源</text>
+      <text x="92" y="644" font-size="19" font-weight="700" fill="#1F2329">办公 AI 自动化</text>
+      <text x="92" y="674" font-size="14" fill="#5A606B">会议语音 · 异构 Excel · 公文制度</text>
+      <text x="92" y="696" font-size="13" fill="#8C939E">解决重复制表、会议纪要与排版耗时</text>
+
+      <!-- CENTER: Coupled Dual-Core Rings -->
+      <rect x="476" y="188" width="536" height="528" rx="24" fill="#F8FAFD" stroke="#D7E7FB" stroke-width="1.8" stroke-dasharray="8 6"/>
+
+      <!-- Upper Core: ML / Mechanism Small Models -->
+      <circle cx="744" cy="346" r="134" fill="#EDF4FD" stroke="#2374E1" stroke-width="2.6" filter="url(#sh2)"/>
+      <text x="744" y="294" font-size="14" font-weight="700" fill="#2374E1" text-anchor="middle">CORE A · 机理与专业小模型</text>
+      <text x="744" y="330" font-size="22" font-weight="700" fill="#1F2329" text-anchor="middle">ML / CV / 物理仿真</text>
+      <text x="744" y="364" font-size="14.5" fill="#1B4D96" text-anchor="middle">管物理精度 · 毫秒级实时寻优</text>
+      <text x="744" y="394" font-size="13.5" fill="#5A606B" text-anchor="middle">AI 主操 · 视觉质检 · 故障预测</text>
+
+      <!-- Lower Core: LLM & Agents -->
+      <circle cx="744" cy="566" r="134" fill="#F3EEF9" stroke="#6940A5" stroke-width="2.6" filter="url(#sh2)"/>
+      <text x="744" y="524" font-size="14" font-weight="700" fill="#6940A5" text-anchor="middle">CORE B · 大模型与办公智能体</text>
+      <text x="744" y="560" font-size="22" font-weight="700" fill="#1F2329" text-anchor="middle">LLM / Agent 编排</text>
+      <text x="744" y="594" font-size="14.5" fill="#4D2D7D" text-anchor="middle">管知识检索 · 跨文件任务执行</text>
+      <text x="744" y="624" font-size="13.5" fill="#5A606B" text-anchor="middle">WorkBuddy · 豆包工作 · 知识库</text>
+
+      <!-- Overlap Sync Pill -->
+      <rect x="652" y="438" width="184" height="36" rx="18" fill="#1F2329"/>
+      <text x="744" y="461" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">双核协同 · 各司其职</text>
+
+      <!-- Input to Dual-Core Bezier Arrows -->
+      <path d="M 382 264 C 460 264, 520 300, 606 328" fill="none" stroke="#6940A5" stroke-width="2.2" marker-end="url(#arr-p2)"/>
+      <path d="M 382 452 C 460 452, 520 375, 606 364" fill="none" stroke="#2374E1" stroke-width="2.2" marker-end="url(#arr-b2)"/>
+      <path d="M 382 640 C 465 640, 525 588, 606 576" fill="none" stroke="#6940A5" stroke-width="2.2" marker-end="url(#arr-p2)"/>
+
+      <!-- SAFETY & VALUE GATE -->
+      <rect x="1044" y="190" width="84" height="524" rx="16" fill="#FCEEEE" stroke="#D9383A" stroke-width="2" stroke-dasharray="6 5"/>
+      <text x="1086" y="452" font-size="16" font-weight="700" fill="#D9383A" text-anchor="middle" transform="rotate(-90 1086 452)" letter-spacing="3">硬联锁 · HITL 人工复核 · 工具一六维体检卡尺</text>
+
+      <!-- Dual-Core through Gate to Output -->
+      <path d="M 878 346 L 1044 346" fill="none" stroke="#2374E1" stroke-width="2.2" marker-end="url(#arr-b2)"/>
+      <path d="M 878 566 L 1044 566" fill="none" stroke="#6940A5" stroke-width="2.2" marker-end="url(#arr-p2)"/>
+      <path d="M 1128 264 L 1198 264" fill="none" stroke="#0F7B6C" stroke-width="2.2" marker-end="url(#arr-g2)"/>
+      <path d="M 1128 452 L 1198 452" fill="none" stroke="#0F7B6C" stroke-width="2.2" marker-end="url(#arr-g2)"/>
+      <path d="M 1128 640 L 1198 640" fill="none" stroke="#0F7B6C" stroke-width="2.2" marker-end="url(#arr-g2)"/>
+
+      <!-- RIGHT: 3 Output Nodes -->
+      <rect x="1208" y="198" width="328" height="132" rx="14" fill="#FFFFFF" stroke="#8AD0C6" stroke-width="2" filter="url(#sh2)"/>
+      <text x="1232" y="238" font-size="18" font-weight="700" fill="#1F2329">研发提速与工艺沉淀</text>
+      <text x="1232" y="270" font-size="14" fill="#5A606B">缩短配方/工艺迭代周期</text>
+      <text x="1232" y="298" font-size="13.5" font-weight="600" fill="#0F7B6C">产出：结构化工艺参数与专利库</text>
+
+      <rect x="1208" y="386" width="328" height="132" rx="14" fill="#FFFFFF" stroke="#8AD0C6" stroke-width="2" filter="url(#sh2)"/>
+      <text x="1232" y="426" font-size="18" font-weight="700" fill="#1F2329">单耗压降与稳定良率</text>
+      <text x="1232" y="458" font-size="14" fill="#5A606B">预知检修 · 降低返工与废品</text>
+      <text x="1232" y="486" font-size="13.5" font-weight="600" fill="#0F7B6C">产出：可验证良率与绿色实测数据</text>
+
+      <rect x="1208" y="574" width="328" height="132" rx="14" fill="#FFFFFF" stroke="#8AD0C6" stroke-width="2" filter="url(#sh2)"/>
+      <text x="1232" y="614" font-size="18" font-weight="700" fill="#1F2329">组织基础人效释放</text>
+      <text x="1232" y="646" font-size="14" fill="#5A606B">跨表自动汇总 · 会议任务闭环</text>
+      <text x="1232" y="674" font-size="13.5" font-weight="600" fill="#0F7B6C">产出：全员基础 AI 协同习惯</text>
+
+      <!-- Bottom Handoff Strip to Tier 2 -->
+      <rect x="68" y="766" width="1468" height="82" rx="14" fill="#EAF6F4" stroke="#0F7B6C" stroke-width="1.8"/>
+      <rect x="94" y="790" width="194" height="34" rx="17" fill="#0F7B6C"/>
+      <text x="191" y="812" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">向第二次第交接跃迁 →</text>
+      <text x="314" y="813" font-size="16" font-weight="600" fill="#1F2329">单靠车间提效无法自动换来高溢价订单：必须把良率、工艺与环保实测资产，输送给第二次第转化为 FAB 与合规 GEO 弹药。</text>
+    </svg>
+  </div>
+
+  <!-- ==================== SLIDE 3: TIER 2 S-CURVE MARKETING FLYWHEEL ==================== -->
+  <div class="diagram-frame" id="slide-3">
+    <svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="dots3" width="28" height="28" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1.1" fill="#E4E7ED"/>
+        </pattern>
+        <filter id="sh3" x="-8%" y="-8%" width="116%" height="122%">
+          <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.06"/>
+        </filter>
+        <marker id="arr-g3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0F7B6C"/>
+        </marker>
+        <marker id="arr-b3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2374E1"/>
+        </marker>
+        <marker id="arr-o3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D9730D"/>
+        </marker>
+      </defs>
+
+      <rect width="1600" height="900" fill="#FFFFFF"/>
+      <rect width="1600" height="900" fill="url(#dots3)"/>
+
+      <!-- Header -->
+      <text x="64" y="64" font-size="34" font-weight="700" fill="#1F2329" letter-spacing="-0.5">第二次第拓扑：企业间（B2B）营销全链路 8 环增长飞轮</text>
+      <text x="64" y="96" font-size="16" fill="#5A606B">S 形端到端业务闭环 × 上下 A2A/HAH 双泳道治理，实现“被看见 → 讲得透 → 跟得紧 → 签得下 → 复购回流”</text>
+      <line x1="64" y1="116" x2="1536" y2="116" stroke="#E2E5EB" stroke-width="1.5"/>
+
+      <!-- TOP SWIMLANE: A2A Automation Layer -->
+      <rect x="110" y="138" width="1380" height="66" rx="12" fill="#EDF4FD" stroke="#9BC2F5" stroke-width="1.6" stroke-dasharray="7 5"/>
+      <rect x="132" y="156" width="176" height="30" rx="15" fill="#2374E1"/>
+      <text x="220" y="176" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">A2A 智能体自动层</text>
+      <text x="332" y="177" font-size="15" font-weight="600" fill="#1B4D96">豆包工作（多模态物料 · FAB 转译 · 白帽 GEO 事实页）  ×  WorkBuddy（本地脱敏表背调 · 漏斗周度审计 · 红蓝对抗陪练）</text>
+
+      <!-- S-CURVE MAIN TRACK -->
+      <!-- Row 1 Connectors (01 -> 02 -> 03 -> 04) -->
+      <line x1="406" y1="334" x2="462" y2="334" stroke="#0F7B6C" stroke-width="3" marker-end="url(#arr-g3)"/>
+      <line x1="752" y1="334" x2="808" y2="334" stroke="#0F7B6C" stroke-width="3" marker-end="url(#arr-g3)"/>
+      <line x1="1098" y1="334" x2="1154" y2="334" stroke="#0F7B6C" stroke-width="3" marker-end="url(#arr-g3)"/>
+
+      <!-- Right Smooth U-Turn Arc (04 -> 05) -->
+      <path d="M 1458 334 C 1546 334, 1546 584, 1472 584" fill="none" stroke="#0F7B6C" stroke-width="3.2" marker-end="url(#arr-g3)"/>
+      <rect x="1484" y="440" width="76" height="34" rx="17" fill="#0F7B6C"/>
+      <text x="1522" y="462" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">获客转线索</text>
+
+      <!-- Row 2 Connectors (05 -> 06 -> 07 -> 08, Right to Left) -->
+      <line x1="1166" y1="584" x2="1110" y2="584" stroke="#2374E1" stroke-width="3" marker-end="url(#arr-b3)"/>
+      <line x1="820" y1="584" x2="764" y2="584" stroke="#2374E1" stroke-width="3" marker-end="url(#arr-b3)"/>
+      <line x1="474" y1="584" x2="418" y2="584" stroke="#2374E1" stroke-width="3" marker-end="url(#arr-b3)"/>
+
+      <!-- Left Flywheel Return Arc (08 -> 01) -->
+      <path d="M 128 584 C 44 584, 44 334, 114 334" fill="none" stroke="#D9730D" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arr-o3)"/>
+      <rect x="18" y="440" width="76" height="34" rx="17" fill="#D9730D"/>
+      <text x="56" y="462" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">口碑反哺</text>
+
+      <!-- ROW 1 NODES (y=244..424, width=278, height=180) -->
+      <!-- 01 -->
+      <rect x="128" y="244" width="278" height="180" rx="16" fill="#FFFFFF" stroke="#0F7B6C" stroke-width="2" filter="url(#sh3)"/>
+      <circle cx="164" cy="280" r="18" fill="#0F7B6C"/>
+      <text x="164" y="286" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">01</text>
+      <text x="194" y="286" font-size="19" font-weight="700" fill="#1F2329">品牌定位与母本</text>
+      <text x="150" y="330" font-size="14" fill="#5A606B">· 竞品心智与空位拆解</text>
+      <text x="150" y="356" font-size="14" fill="#5A606B">· 1 页纸双语品牌母本</text>
+      <text x="150" y="382" font-size="14" fill="#5A606B">· 对外口径与违禁词校验</text>
+
+      <!-- 02 -->
+      <rect x="474" y="244" width="278" height="180" rx="16" fill="#FFFFFF" stroke="#0F7B6C" stroke-width="2" filter="url(#sh3)"/>
+      <circle cx="510" cy="280" r="18" fill="#0F7B6C"/>
+      <text x="510" y="286" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">02</text>
+      <text x="540" y="286" font-size="19" font-weight="700" fill="#1F2329">品宣与公关传播</text>
+      <text x="496" y="330" font-size="14" fill="#5A606B">· 1 次素材 → 5 端成品</text>
+      <text x="496" y="356" font-size="14" fill="#5A606B">· 展会/新品多模态直出</text>
+      <text x="496" y="382" font-size="14" fill="#5A606B">· 客户 NDA 自动拦截</text>
+
+      <!-- 03 -->
+      <rect x="820" y="244" width="278" height="180" rx="16" fill="#FFFFFF" stroke="#0F7B6C" stroke-width="2" filter="url(#sh3)"/>
+      <circle cx="856" cy="280" r="18" fill="#0F7B6C"/>
+      <text x="856" y="286" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">03</text>
+      <text x="886" y="286" font-size="19" font-weight="700" fill="#1F2329">FAB 卖点资产化</text>
+      <text x="842" y="330" font-size="14" fill="#5A606B">· 参数转译为算账语言</text>
+      <text x="842" y="356" font-size="14" fill="#5A606B">· 采购/总工/老板三套卡</text>
+      <text x="842" y="382" font-size="14" fill="#5A606B">· Top 5 竞品杀手卡库</text>
+
+      <!-- 04 -->
+      <rect x="1166" y="244" width="292" height="180" rx="16" fill="#EAF6F4" stroke="#0F7B6C" stroke-width="2.4" filter="url(#sh3)"/>
+      <circle cx="1202" cy="280" r="18" fill="#0F7B6C"/>
+      <text x="1202" y="286" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">04</text>
+      <text x="1232" y="286" font-size="19" font-weight="700" fill="#1F2329">2026 合规 GEO</text>
+      <text x="1188" y="330" font-size="14" fill="#0C5B50">· 对标 CAAC / T/CAPT 026</text>
+      <text x="1188" y="356" font-size="14" fill="#0C5B50">· 官网三区分治事实库</text>
+      <text x="1188" y="382" font-size="14" fill="#0C5B50">· 可见率 / 一致率白盒测</text>
+
+      <!-- ROW 2 NODES (y=494..674, Right to Left: 05 -> 06 -> 07 -> 08) -->
+      <!-- 05 (Rightmost) -->
+      <rect x="1166" y="494" width="292" height="180" rx="16" fill="#FFFFFF" stroke="#2374E1" stroke-width="2" filter="url(#sh3)"/>
+      <circle cx="1202" cy="530" r="18" fill="#2374E1"/>
+      <text x="1202" y="536" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">05</text>
+      <text x="1232" y="536" font-size="19" font-weight="700" fill="#1F2329">Leads 轻量 CRM</text>
+      <text x="1188" y="580" font-size="14" fill="#5A606B">· 脱敏表 5 分钟自动背调</text>
+      <text x="1188" y="606" font-size="14" fill="#5A606B">· ABCD 分级与撞单预警</text>
+      <text x="1188" y="632" font-size="14" fill="#5A606B">· 多语种首封破冰草稿</text>
+
+      <!-- 06 -->
+      <rect x="820" y="494" width="278" height="180" rx="16" fill="#FFFFFF" stroke="#2374E1" stroke-width="2" filter="url(#sh3)"/>
+      <circle cx="856" cy="530" r="18" fill="#2374E1"/>
+      <text x="856" y="536" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">06</text>
+      <text x="886" y="536" font-size="19" font-weight="700" fill="#1F2329">商机漏斗管控</text>
+      <text x="842" y="580" font-size="14" fill="#5A606B">· 6 阶段可验证客户门槛</text>
+      <text x="842" y="606" font-size="14" fill="#5A606B">· 送样/评审停滞自动标红</text>
+      <text x="842" y="632" font-size="14" fill="#5A606B">· 周会 1 对 1 追问清单</text>
+
+      <!-- 07 -->
+      <rect x="474" y="494" width="278" height="180" rx="16" fill="#EDF4FD" stroke="#2374E1" stroke-width="2.4" filter="url(#sh3)"/>
+      <circle cx="510" cy="530" r="18" fill="#2374E1"/>
+      <text x="510" y="536" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">07</text>
+      <text x="540" y="536" font-size="19" font-weight="700" fill="#1F2329">销售红蓝对抗</text>
+      <text x="496" y="580" font-size="14" fill="#1B4D96">· RFQ 定制方案报价副驾</text>
+      <text x="496" y="606" font-size="14" fill="#1B4D96">· AI 高压买手多轮陪练</text>
+      <text x="496" y="632" font-size="14" fill="#1B4D96">· 萃取销冠经验加速新人</text>
+
+      <!-- 08 (Leftmost) -->
+      <rect x="128" y="494" width="278" height="180" rx="16" fill="#FFFFFF" stroke="#2374E1" stroke-width="2" filter="url(#sh3)"/>
+      <circle cx="164" cy="530" r="18" fill="#2374E1"/>
+      <text x="164" y="536" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">08</text>
+      <text x="194" y="536" font-size="19" font-weight="700" fill="#1F2329">老客复购经营</text>
+      <text x="150" y="580" font-size="14" fill="#5A606B">· 超期未反单沉默预警</text>
+      <text x="150" y="606" font-size="14" fill="#5A606B">· 一客一策下季主动提案</text>
+      <text x="150" y="632" font-size="14" fill="#5A606B">· 交叉销售新工艺/新品</text>
+
+      <!-- BOTTOM SWIMLANE: HAH Human Approval Redline -->
+      <rect x="110" y="726" width="1380" height="72" rx="12" fill="#FCEEEE" stroke="#F2A5A6" stroke-width="1.6" stroke-dasharray="7 5"/>
+      <rect x="132" y="747" width="176" height="30" rx="15" fill="#D9383A"/>
+      <text x="220" y="767" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">HAH 人工签批红线</text>
+      <text x="332" y="768" font-size="15" font-weight="600" fill="#9E1F20">品牌定位与大客户 NDA 露出 · 性能参数承诺边界 · A 类客户分配与开发信外发 · 最终报价底线、折扣与账期签批</text>
+
+      <text x="110" y="844" font-size="13.5" fill="#5A606B">商机在第 06–07 环进入正式投标、签约与履约后，无缝交棒给第三次第「经营韧性与隐形利润中枢族」守住利润底线。</text>
+    </svg>
+  </div>
+
+  <!-- ==================== SLIDE 4: TIER 3 SPINE-AND-BRANCH TEMPORAL COUPLING ==================== -->
+  <div class="diagram-frame" id="slide-4">
+    <svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="dots4" width="28" height="28" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1.1" fill="#E4E7ED"/>
+        </pattern>
+        <filter id="sh4" x="-8%" y="-8%" width="116%" height="122%">
+          <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.06"/>
+        </filter>
+        <marker id="arr-g4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0F7B6C"/>
+        </marker>
+        <marker id="arr-r4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D9383A"/>
+        </marker>
+        <marker id="arr-o4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D9730D"/>
+        </marker>
+        <marker id="arr-b4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2374E1"/>
+        </marker>
+        <marker id="arr-p4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#6940A5"/>
+        </marker>
+      </defs>
+
+      <rect width="1600" height="900" fill="#FFFFFF"/>
+      <rect width="1600" height="900" fill="url(#dots4)"/>
+
+      <!-- Header -->
+      <text x="64" y="64" font-size="34" font-weight="700" fill="#1F2329" letter-spacing="-0.5">第三次第拓扑：经营韧性与隐形利润中枢（六大盲点 × 营销时序咬合）</text>
+      <text x="64" y="96" font-size="16" fill="#5A606B">以“企业间（B2B）营销主链”为时间中轴，上下六大盲点分池精准挂载，形成“前置入场 → 签约守利 → 复盘进化”闭环</text>
+      <line x1="64" y1="116" x2="1536" y2="116" stroke="#E2E5EB" stroke-width="1.5"/>
+
+      <!-- CENTRAL TEMPORAL SPINE (y=414..502) -->
+      <rect x="64" y="410" width="1472" height="96" rx="48" fill="#EAF6F4" stroke="#0F7B6C" stroke-width="2.4" filter="url(#sh4)"/>
+
+      <!-- 4 Spine Milestones -->
+      <rect x="96" y="428" width="286" height="60" rx="30" fill="#FFFFFF" stroke="#8AD0C6" stroke-width="1.6"/>
+      <text x="239" y="454" font-size="15.5" font-weight="700" fill="#0F7B6C" text-anchor="middle">T1 · 前置准入与表达</text>
+      <text x="239" y="476" font-size="12.5" fill="#5A606B" text-anchor="middle">品牌 / FAB / 白帽 GEO</text>
+
+      <line x1="386" y1="458" x2="444" y2="458" stroke="#0F7B6C" stroke-width="2.6" marker-end="url(#arr-g4)"/>
+
+      <rect x="454" y="428" width="286" height="60" rx="30" fill="#FFFFFF" stroke="#8AD0C6" stroke-width="1.6"/>
+      <text x="597" y="454" font-size="15.5" font-weight="700" fill="#0F7B6C" text-anchor="middle">T2 · 线索转化与签约</text>
+      <text x="597" y="476" font-size="12.5" fill="#5A606B" text-anchor="middle">Leads / 漏斗 / 谈单报价</text>
+
+      <line x1="744" y1="458" x2="802" y2="458" stroke="#0F7B6C" stroke-width="2.6" marker-end="url(#arr-g4)"/>
+
+      <rect x="812" y="428" width="296" height="60" rx="30" fill="#FFFFFF" stroke="#8AD0C6" stroke-width="1.6"/>
+      <text x="960" y="454" font-size="15.5" font-weight="700" fill="#0F7B6C" text-anchor="middle">T3 · 排产履约与交付</text>
+      <text x="960" y="476" font-size="12.5" fill="#5A606B" text-anchor="middle">备料 / 生产 / 质检 / 清关</text>
+
+      <line x1="1112" y1="458" x2="1170" y2="458" stroke="#0F7B6C" stroke-width="2.6" marker-end="url(#arr-g4)"/>
+
+      <rect x="1180" y="428" width="322" height="60" rx="30" fill="#0F7B6C"/>
+      <text x="1341" y="454" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">T4 · 回款复盘与老客复购</text>
+      <text x="1341" y="476" font-size="12.5" fill="#D2EFE9" text-anchor="middle">真毛利复盘 → 驱动下一轮增长</text>
+
+      <!-- TOP 3 BLIND-SPOT POOLS (y=148..326) -->
+      <!-- Pool D (Left-Top -> feeds T1) -->
+      <rect x="68" y="148" width="444" height="176" rx="16" fill="#FFFFFF" stroke="#0F7B6C" stroke-width="2" filter="url(#sh4)"/>
+      <rect x="92" y="168" width="132" height="26" rx="13" fill="#EAF6F4"/>
+      <text x="158" y="186" font-size="12.5" font-weight="700" fill="#0F7B6C" text-anchor="middle">前置入场券 · D 池</text>
+      <text x="92" y="224" font-size="20" font-weight="700" fill="#1F2329">出海合规、ESG 碳足迹与贸易风控</text>
+      <text x="92" y="254" font-size="14" fill="#5A606B">法规关税雷达 · 欧盟 CBAM 碳底稿 · 证照效期核验</text>
+      <text x="92" y="286" font-size="13.5" font-weight="600" fill="#0F7B6C">咬合点：上游喂给 FAB/GEO 权威信源，下游守住清关</text>
+      <!-- Arrow D -> T1 -->
+      <path d="M 239 324 L 239 406" fill="none" stroke="#0F7B6C" stroke-width="2.6" marker-end="url(#arr-g4)"/>
+      <rect x="176" y="348" width="126" height="26" rx="13" fill="#FFFFFF" stroke="#8AD0C6"/>
+      <text x="239" y="366" font-size="12" font-weight="600" fill="#0F7B6C" text-anchor="middle">前置赋能 T1</text>
+
+      <!-- Pool A (Center-Top <- triggered by T2, feeds T3/T4) -->
+      <rect x="578" y="148" width="444" height="176" rx="16" fill="#FFFFFF" stroke="#D9383A" stroke-width="2" filter="url(#sh4)"/>
+      <rect x="602" y="168" width="144" height="26" rx="13" fill="#FCEEEE"/>
+      <text x="674" y="186" font-size="12.5" font-weight="700" fill="#D9383A" text-anchor="middle">赢单防亏 · A 池</text>
+      <text x="602" y="224" font-size="20" font-weight="700" fill="#1F2329">招投标与大项目交付（LTC 后端）</text>
+      <text x="602" y="254" font-size="14" fill="#5A606B">废标暗雷秒读 · 非标 BOM 核价 · 合同红线 · 变更催款</text>
+      <text x="602" y="286" font-size="13.5" font-weight="600" fill="#D9383A">咬合点：紧接营销报价签约，杜绝漏算成本与霸王条款</text>
+      <!-- Arrow T2 -> A -->
+      <path d="M 674 410 L 674 334" fill="none" stroke="#D9383A" stroke-width="2.6" marker-end="url(#arr-r4)"/>
+      <rect x="611" y="352" width="126" height="26" rx="13" fill="#FFFFFF" stroke="#F2A5A6"/>
+      <text x="674" y="370" font-size="12" font-weight="600" fill="#D9383A" text-anchor="middle">承接 T2 商机</text>
+
+      <!-- Pool C (Right-Top <- from T3, feeds T4) -->
+      <rect x="1088" y="148" width="444" height="176" rx="16" fill="#FFFFFF" stroke="#2374E1" stroke-width="2" filter="url(#sh4)"/>
+      <rect x="1112" y="168" width="144" height="26" rx="13" fill="#EDF4FD"/>
+      <text x="1184" y="186" font-size="12.5" font-weight="700" fill="#2374E1" text-anchor="middle">口碑复购 · C 池</text>
+      <text x="1112" y="224" font-size="20" font-weight="700" fill="#1F2329">全面质量（QMS）与售后知识库</text>
+      <text x="1112" y="254" font-size="14" fill="#5A606B">IQC/IPQC 根因聚类 · 8D 报告起草 · 售后排障副驾</text>
+      <text x="1112" y="286" font-size="13.5" font-weight="600" fill="#2374E1">咬合点：交付良率与售后速度直接决定 T4 老客复购</text>
+      <!-- Arrow C -> T4 -->
+      <path d="M 1341 324 L 1341 406" fill="none" stroke="#2374E1" stroke-width="2.6" marker-end="url(#arr-b4)"/>
+      <rect x="1278" y="348" width="126" height="26" rx="13" fill="#FFFFFF" stroke="#9BC2F5"/>
+      <text x="1341" y="366" font-size="12" font-weight="600" fill="#2374E1" text-anchor="middle">护航 T4 复购</text>
+
+      <!-- BOTTOM 3 BLIND-SPOT POOLS (y=592..772) -->
+      <!-- Pool F (Left-Bottom -> enables entire spine) -->
+      <rect x="68" y="592" width="444" height="176" rx="16" fill="#FFFFFF" stroke="#D9730D" stroke-width="2" filter="url(#sh4)"/>
+      <rect x="92" y="612" width="144" height="26" rx="13" fill="#FDF3E8"/>
+      <text x="164" y="630" font-size="12.5" font-weight="700" fill="#D9730D" text-anchor="middle">底层引擎 · F 池</text>
+      <text x="92" y="668" font-size="20" font-weight="700" fill="#1F2329">人才赋能与 KPI/OKR 组织激励</text>
+      <text x="92" y="698" font-size="14" fill="#5A606B">老骨干经验萃取 Skill · 新人 30 天陪练 · 结果型激励</text>
+      <text x="92" y="730" font-size="13.5" font-weight="600" fill="#D9730D">咬合点：自下而上托底全链，防工具闲置与人才断层</text>
+      <!-- Arrow F -> Spine -->
+      <path d="M 290 592 L 290 512" fill="none" stroke="#D9730D" stroke-width="2.6" marker-end="url(#arr-o4)"/>
+      <rect x="220" y="538" width="140" height="26" rx="13" fill="#FFFFFF" stroke="#F3C08C"/>
+      <text x="290" y="556" font-size="12" font-weight="600" fill="#D9730D" text-anchor="middle">组织驱动全链路</text>
+
+      <!-- Pool B (Center-Bottom <- triggered by T3) -->
+      <rect x="578" y="592" width="444" height="176" rx="16" fill="#FFFFFF" stroke="#D9730D" stroke-width="2" filter="url(#sh4)"/>
+      <rect x="602" y="612" width="144" height="26" rx="13" fill="#FDF3E8"/>
+      <text x="674" y="630" font-size="12.5" font-weight="700" fill="#D9730D" text-anchor="middle">成本大闸 · B 池</text>
+      <text x="602" y="668" font-size="20" font-weight="700" fill="#1F2329">采购寻源、比价与库存降本（S2P）</text>
+      <text x="602" y="698" font-size="14" fill="#5A606B">异构报价清洗比价 · 行情+库存补货 · 呆滞料 BOM 盘活</text>
+      <text x="602" y="730" font-size="13.5" font-weight="600" fill="#D9730D">咬合点：签约排产即触发比价与呆滞消耗，锁住 60%+ 成本</text>
+      <!-- Arrow T3 -> B -->
+      <path d="M 880 506 L 880 584" fill="none" stroke="#D9730D" stroke-width="2.6" marker-end="url(#arr-o4)"/>
+      <rect x="817" y="532" width="126" height="26" rx="13" fill="#FFFFFF" stroke="#F3C08C"/>
+      <text x="880" y="550" font-size="12" font-weight="600" fill="#D9730D" text-anchor="middle">联动 T3 排产</text>
+
+      <!-- Pool E (Right-Bottom <- from T4, feedback loop) -->
+      <rect x="1088" y="592" width="444" height="176" rx="16" fill="#FFFFFF" stroke="#6940A5" stroke-width="2" filter="url(#sh4)"/>
+      <rect x="1112" y="612" width="144" height="26" rx="13" fill="#F3EEF9"/>
+      <text x="1184" y="630" font-size="12.5" font-weight="700" fill="#6940A5" text-anchor="middle">利润中枢 · E 池</text>
+      <text x="1112" y="668" font-size="20" font-weight="700" fill="#1F2329">业财融合与经营驾驶舱</text>
+      <text x="1112" y="698" font-size="14" fill="#5A606B">订单/客户真毛利穿透 · 揪出毒订单 · 现金流与压价测算</text>
+      <text x="1112" y="730" font-size="13.5" font-weight="600" fill="#6940A5">咬合点：穿透全链利润真相，反哺下一轮营销聚焦高利客群</text>
+      <!-- Arrow T4 -> E -->
+      <path d="M 1341 506 L 1341 584" fill="none" stroke="#6940A5" stroke-width="2.6" marker-end="url(#arr-p4)"/>
+      <rect x="1272" y="532" width="138" height="26" rx="13" fill="#FFFFFF" stroke="#C5B0E4"/>
+      <text x="1341" y="550" font-size="12" font-weight="600" fill="#6940A5" text-anchor="middle">穿透核算 T4 毛利</text>
+
+      <!-- Bottom Feedback Arc from E back to F & T1 -->
+      <path d="M 1310 768 C 1310 842, 290 842, 290 778" fill="none" stroke="#6940A5" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#arr-p4)"/>
+      <rect x="650" y="810" width="300" height="30" rx="15" fill="#F3EEF9" stroke="#C5B0E4"/>
+      <text x="800" y="830" font-size="13" font-weight="700" fill="#6940A5" text-anchor="middle">经营利润真相 → 反哺组织激励与下一轮聚焦</text>
+    </svg>
+  </div>
+
+</main>
+
+<script>
+  function showSlide(n) {
+    document.querySelectorAll('.diagram-frame').forEach((el, idx) => {
+      el.classList.toggle('active', idx + 1 === n);
+    });
+    document.querySelectorAll('.tab-btn').forEach((btn, idx) => {
+      btn.classList.toggle('active', idx + 1 === n);
+    });
+  }
+  const p = new URLSearchParams(window.location.search);
+  const s = parseInt(p.get('slide') || '1', 10);
+  if (s >= 1 && s <= 4) showSlide(s);
+  if (p.get('export') === '1') document.documentElement.classList.add('export');
+</script>
+</body>
+</html>
