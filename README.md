@@ -1,38 +1,33 @@
-# svg-diagram-architect
+# SVG Diagram Architect 2.0 · 中文图示架构师
 
-专业级 SVG 说明图示、系统拓扑图、本质图与 16:9 信息图架构设计 Agent Skill。借鉴前沿大模型空间推理与高星视觉图示规范，将高质量绘图能力拆解为**任何模型（包括 DeepSeek 4.1 Flash 等轻量快速模型）均可稳定复现的确定性 SVG 工程流程**。
+将流程、商业案例、技术争议和数据转为可编辑 SVG。支持快速绘图、专业图解与本质图解。2.0 保留原版企业拓扑示例，增加开放问题、机制对照、反例检验与浏览器文字边界检查。
 
-## 核心解决什么问题
+![发送前核验与人工干预对照](examples/inquiry.svg)
 
-通用大模型直接画架构图或说明图示时，最容易陷入“CSS 矩形文字卡片罗列（浓重 PPT 味）、缺乏几何隐喻、连线穿字、文字溢出”的陷阱。本 Skill 通过以下机制彻底解决：
+[开放问题与方案试验](references/trial.md) · [订单排名反转](examples/orders.svg) · [决策临界点](examples/threshold.svg) · [审批分支](examples/refund.svg) · [原版四页企业拓扑](examples/enterprise-ai-topology-showcase.html)
 
-1. **六条反 PPT 卡片铁律**：严禁并排文字框充数、严禁图面出现“风格自白”标签、严格控制节点字数与留白；
-2. **信息结构 → SVG 几何隐喻选型矩阵**：针对“三层递进、双核协同与安全闸门、8 环 S 形增长飞轮、中轴主干 × 周边时序挂载、星环辐射、四象限决策”等 6 类常见结构，强制映射对应 SVG 几何形态（梯形金字塔、耦合双圆环、S 形轨道、中轴放射等）；
-3. **纯 SVG 数学坐标系（`viewBox="0 0 1600 900"`）**：内置中文单字宽度预算公式、克制日间画廊语义色板与即拿即用的 `<defs>` 矢量箭头/阴影/点阵骨架；
-4. **视觉自检闭环**：生成后导出 `1920×1080` PNG 实图验收，拦截溢出与重叠。
+## 安装与使用
 
-## 仓库结构
-
-```text
-svg-diagram-architect/
-├── SKILL.md                                     # Agent Skill 核心指令与确定性 SVG 模板
-├── README.md                                    # 项目说明与安装指引
-├── LICENSE                                      # MIT License
-└── examples/
-    └── enterprise-ai-topology-showcase.html     # 4 张 16:9 纯 SVG 系统拓扑图实测成品（梯形金字塔 / 双核耦合 / S 形飞轮 / 中轴咬合）
+```sh
+git clone https://github.com/Atange2023/svg-diagram-architect.git ~/.codex/skills/svg-diagram-architect
 ```
 
-## 快速安装与使用
+已用 Git 安装的用户可在干净的仓库内执行 git pull --ff-only。重新打开会话后试用以下提示。
 
-将本仓库克隆或软链接至您所使用 Agent 的全局 Skills 目录（例如 `~/.agents/skills/svg-diagram-architect`、`~/.claude/skills/` 或 WorkBuddy 技能目录）：
+> 用 $svg-diagram-architect 绘制一张 16:9 本质图，比较 AI 人工叫停与发送前核验。呈现员工风险、试点代价、适用边界和可验证的问题。
 
-```bash
-git clone https://github.com/Atange2023/svg-diagram-architect.git
+可独立使用，或先用 [Essence Lens](https://github.com/Atange2023/essence-lens) 分析。两个技能通过对话上下文交接。优先参考 inquiry.svg；accountability.svg、mandate.svg 等保留作不同立场下的回归对照，不能视为真实事故推演结果。
+
+## 验证
+
+在仓库根目录用 Python 3.10+ 运行以下检查。它们覆盖给定案例的文字结构与数学条件，不评价真实产品或跨模型胜率。
+
+```sh
+python3 -B examples/test_focus.py
+python3 -B examples/test_public.py
+python3 -B examples/test_inquiry.py
 ```
 
-唤起示例：
-> “使用 `svg-diagram-architect` 技能，为我绘制一张 16:9 的三层演进架构拓扑图，采用梯形分层与贝塞尔连线，并导出高清 PNG 视觉验收。”
+可选预览需要 Node、Playwright 与 Chromium。在具备这些依赖的环境运行 `node scripts/inspect.cjs examples/inquiry.svg preview.png`。仅用于可信静态 SVG。文字矩形检测不能代替连线、语义和视觉复审。
 
-## License
-
-MIT License — 详见 [LICENSE](./LICENSE)。
+[完整技能指令](SKILL.md) · MIT

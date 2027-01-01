@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="refund-t refund-d" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#132E39" font-size="28">
+<title id="refund-t">退款申请中，哪些需要人工复核？</title><desc id="refund-d">示例规则中，缺材料的申请先补件再校验。齐备且符合自动退款条件的申请直接退款，其他交人工复核，通过才退款，否则告知原因。</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#132E39"/></marker></defs>
+<rect width="1600" height="900" fill="#FBFAF6"/>
+<path d="M88 208H1512M88 777H1512" stroke="#CCD7D6" stroke-width="2"/>
+<text x="88" y="78" fill="#B8401A" font-size="24" font-weight="700">企业流程   /   退款审核</text>
+<text x="1512" y="78" text-anchor="end" fill="#496171" font-size="23">教学假设</text>
+<text x="84" y="166" font-size="52" font-weight="700">材料齐全后，只有不符合自动退款条件的申请才转人工</text>
+<g fill="none" stroke="#132E39" stroke-width="4" marker-end="url(#arr)">
+<path d="M221 371H325"/><path d="M550 371H769"/><path d="M1051 371H1323"/>
+<path d="M438 457V600"/><path stroke-dasharray="10 8" d="M326 650H177Q149 650 149 622V450Q149 421 177 421H372"/>
+<path d="M910 458V600"/><path d="M1034 650H1323"/><path d="M1016 600L1164 470Q1186 451 1212 451H1408V424"/>
+</g>
+<g text-anchor="middle" font-weight="650">
+<rect x="82" y="322" width="139" height="98" rx="49" fill="#DDE9E7"/><text x="151" y="381">申请</text>
+<path d="M328 371L438 286L548 371L438 456Z M772 371L910 286L1048 371L910 456Z" fill="#FBFAF6" stroke="#132E39" stroke-width="3"/>
+<text x="438" y="381">材料齐全？</text><text x="910" y="359" font-size="26">符合自动</text><text x="910" y="401" font-size="26">退款条件？</text>
+<rect x="1326" y="322" width="164" height="98" rx="49" fill="#132E39"/><text x="1408" y="381" fill="white">退款</text>
+<rect x="326" y="602" width="224" height="96" rx="14" fill="#DDE9E7"/><text x="438" y="660">申请人补件</text>
+<rect x="786" y="602" width="248" height="96" rx="14" fill="#B8401A"/><text x="910" y="660" fill="white" font-size="34">人工复核</text>
+<rect x="1326" y="602" width="190" height="96" rx="48" fill="#DDE9E7"/><text x="1421" y="660" font-size="24">告知驳回原因</text>
+</g>
+<g fill="#496171" font-size="26"><text x="642" y="349">是</text><text x="1174" y="349">是</text><text x="462" y="535">否</text><text x="934" y="535">否</text><text x="1176" y="516">通过</text><text x="1134" y="629">未通过</text><text x="173" y="555">重新校验</text></g>
+<text x="88" y="841" fill="#496171" font-size="26">补件只触发重新校验。自动退款和人工复核通过共用同一个退款出口。</text></svg>

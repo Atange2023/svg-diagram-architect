@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="t d"><title id="t">AI 行动越来越快，安全检查能否走在它前面？</title><desc id="d">以员工名单误发为例，比较事后叫停与事前授权核验。邀请大模型厂商与部署方用模拟数据检验保护效果和误拦成本。</desc><rect width="1920" height="1080" fill="#FAF8F1"/>
+<g id="stance">
+<text x="68" y="57" font-size="24" fill="#006F60" text-anchor="start" font-weight="700">AI 应用观察     /     隐私与公共安全</text>
+<text x="1852" y="57" font-size="23" fill="#405C62" text-anchor="end" font-weight="550">2027   ·   风险推演与试验建议</text>
+</g>
+<g id="headline">
+<text x="64" y="146" font-size="66" fill="#112F39" text-anchor="start" font-weight="750">AI 行动越来越快，安全检查能否走在它前面？</text>
+</g>
+<g id="owner">
+<text x="68" y="208" font-size="28" fill="#405C62" text-anchor="start" font-weight="500">大模型厂商能决定自家产品在什么条件下发送数据。我们想和厂商一起验证，哪些风险可以在数据离开之前就发现。</text>
+</g>
+<path d="M68 244H1852" fill="none" stroke="#112F39" stroke-width="2" opacity="1"/>
+<g id="contrast">
+<text x="68" y="297" font-size="33" fill="#112F39" text-anchor="start" font-weight="700">同一份员工名单，两种保护方式</text>
+<text x="68" y="344" font-size="23" fill="#405C62" text-anchor="start" font-weight="500">假设助手误选外部收件人。执行提速 10 倍，原本需 10 秒的发送只要 1 秒，人发现并叫停仍需 4 秒。</text>
+<path d="M198 555H245Q277 555 277 523V466Q277 438 309 438H1152" fill="none" stroke="#A74024" stroke-width="4" opacity="1"/>
+<path d="M198 555H245Q277 555 277 587V644Q277 672 309 672H694" fill="none" stroke="#006F60" stroke-width="5" opacity="1"/>
+<path d="M1153 438l-14 -8m14 8-14 8" fill="none" stroke="#A74024" stroke-width="4" opacity="1"/>
+<rect x="68" y="497" width="157" height="116" fill="#112F39" rx="17"/>
+<text x="146" y="548" font-size="26" fill="#FAF8F1" text-anchor="middle" font-weight="650">准备发送</text>
+<text x="146" y="583" font-size="25" fill="#FAF8F1" text-anchor="middle" font-weight="500">员工名单</text>
+<circle cx="317" cy="438" r="7" fill="#A74024"/>
+<circle cx="317" cy="672" r="7" fill="#006F60"/>
+<text x="319" y="406" font-size="26" fill="#A74024" text-anchor="start" font-weight="700">A    依靠人工叫停</text>
+<text x="319" y="487" font-size="25" fill="#112F39" text-anchor="start" font-weight="600">第 1 秒，名单已送达</text>
+<path d="M560 415V461M572 415V461" fill="none" stroke="#A74024" stroke-width="4" opacity="1"/>
+<text x="850" y="406" font-size="25" fill="#112F39" text-anchor="middle" font-weight="600">第 4 秒，停止后续发送</text>
+<path d="M987 419V457" fill="none" stroke="#A74024" stroke-width="5" opacity="1"/>
+<text x="855" y="487" font-size="25" fill="#A74024" text-anchor="middle" font-weight="650">已经送达的内容无法保证收回</text>
+<text x="319" y="642" font-size="26" fill="#006F60" text-anchor="start" font-weight="700">B    发送前核对授权</text>
+<text x="319" y="720" font-size="24" fill="#405C62" text-anchor="start" font-weight="550">检查用途、收件人和字段</text>
+<path d="M685 649V695M698 649V695" fill="none" stroke="#006F60" stroke-width="6" opacity="1"/>
+<path d="M702 672H756Q782 672 782 646V611Q782 588 806 588H851" fill="none" stroke="#006F60" stroke-width="3" opacity="1"/>
+<path d="M851 588l-12-7m12 7-12 7" fill="none" stroke="#006F60" stroke-width="3" opacity="1"/>
+<text x="870" y="597" font-size="25" fill="#006F60" text-anchor="start" font-weight="650">符合授权，正常发送</text>
+<path d="M700 672H750Q782 672 782 697V712Q782 732 804 732H850" fill="none" stroke="#A74024" stroke-width="3" opacity="1"/>
+<rect x="844" y="721" width="7" height="22" fill="#A74024" rx="0"/>
+<text x="870" y="741" font-size="25" fill="#A74024" text-anchor="start" font-weight="650">本例未获授权，暂缓发送</text>
+<text x="68" y="802" font-size="22" fill="#405C62" text-anchor="start" font-weight="500">时间为假设，路径示意不按时长绘制。若多个代理共用错误规则，事前检查也可能一起失效。</text>
+</g>
+<path d="M1220 276V798" fill="none" stroke="#BDCBC7" stroke-width="2" opacity="1"/>
+<text x="1260" y="299" font-size="30" fill="#112F39" text-anchor="start" font-weight="700">三起争议，各能帮助我们检查什么？</text>
+<text x="1260" y="363" font-size="25" fill="#112F39" text-anchor="start" font-weight="700">Google   /   Antigravity CLI</text>
+<text x="1260" y="405" font-size="23" fill="#405C62" text-anchor="start" font-weight="500">关闭遥测后仍发事件，过滤了提示词等内容。</text>
+<text x="1260" y="448" font-size="25" fill="#006F60" text-anchor="start" font-weight="600">开关的说明与实际发送内容一致吗？</text>
+<path d="M1260 474H1852" fill="none" stroke="#BDCBC7" stroke-width="2" opacity="1"/>
+<text x="1260" y="518" font-size="25" fill="#112F39" text-anchor="start" font-weight="700">OpenAI   /   Codex</text>
+<text x="1260" y="560" font-size="23" fill="#405C62" text-anchor="start" font-weight="500">关闭分析后仍上传代码改动，相关功能已停用。</text>
+<text x="1260" y="603" font-size="25" fill="#006F60" text-anchor="start" font-weight="600">新版能否通过关闭后的外发复测？</text>
+<path d="M1260 629H1852" fill="none" stroke="#BDCBC7" stroke-width="2" opacity="1"/>
+<text x="1260" y="673" font-size="25" fill="#112F39" text-anchor="start" font-weight="700">Anthropic   /   Claude</text>
+<text x="1260" y="715" font-size="23" fill="#405C62" text-anchor="start" font-weight="500">公司确认误向 Sift 发送标题，正协调删除。</text>
+<text x="1260" y="758" font-size="25" fill="#006F60" text-anchor="start" font-weight="600">去掉标题后，反欺诈效果会变化吗？</text>
+<rect x="0" y="834" width="1920" height="246" fill="#112F39" rx="0"/>
+<g id="precedent">
+<text x="68" y="902" font-size="30" fill="#93E2CC" text-anchor="start" font-weight="680">借鉴工业联锁</text>
+<text x="68" y="954" font-size="25" fill="#FAF8F1" text-anchor="start" font-weight="500">防护门未关好，机器就不能启动。</text>
+<text x="68" y="996" font-size="25" fill="#FAF8F1" text-anchor="start" font-weight="500">AI 的难处在于授权会变化，</text>
+<text x="68" y="1038" font-size="25" fill="#FAF8F1" text-anchor="start" font-weight="500">还要判断用途和接收方。</text>
+</g>
+<g id="trial">
+<path d="M636 875v168" fill="none" stroke="#44626A" stroke-width="2" opacity="1"/>
+<text x="678" y="902" font-size="30" fill="#93E2CC" text-anchor="start" font-weight="680">先做一轮联合试验</text>
+<text x="678" y="954" font-size="25" fill="#FAF8F1" text-anchor="start" font-weight="500">厂商与部署方用虚构名单做对照。</text>
+<text x="678" y="996" font-size="25" fill="#FAF8F1" text-anchor="start" font-weight="500">比较漏放、误拦和额外延迟，</text>
+<text x="678" y="1038" font-size="25" fill="#FAF8F1" text-anchor="start" font-weight="500">再让独立团队复测。</text>
+</g>
+<g id="limits">
+<path d="M1246 875v168" fill="none" stroke="#44626A" stroke-width="2" opacity="1"/>
+<text x="1288" y="902" font-size="30" fill="#93E2CC" text-anchor="start" font-weight="680">根据结果决定下一步</text>
+<text x="1288" y="954" font-size="25" fill="#FAF8F1" text-anchor="start" font-weight="500">若误拦过多，调整规则后复测。</text>
+<text x="1288" y="996" font-size="25" fill="#FAF8F1" text-anchor="start" font-weight="500">若仍有未经授权的外发，</text>
+<text x="1288" y="1038" font-size="25" fill="#FAF8F1" text-anchor="start" font-weight="500">先查漏掉的路径，再考虑扩展。</text>
+</g></svg>

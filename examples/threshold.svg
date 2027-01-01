@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="threshold-t threshold-d" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><title id="threshold-t">乙的退货率降到 25%，就能追平甲</title><desc id="threshold-d">固定乙支付订单 120 单，退货率从 30% 降至 25%，可多留下 6 单。</desc><rect width="1600" height="900" fill="#FBFAF6"/>
+<text x="88" y="78" font-size="24" fill="#B8401A" text-anchor="start" font-weight="700">投放复盘   /   订单质量</text>
+<text x="1512" y="78" font-size="23" fill="#496171" text-anchor="end" font-weight="500">教学假设     02 / 02</text>
+<text x="84" y="166" font-size="54" fill="#132E39" text-anchor="start" font-weight="700">乙的退货率降到 25%，就能追平甲</text>
+<path d="M88 208 L1512 208" stroke="#CCD7D6" stroke-width="2" stroke-dasharray="none"/>
+<text x="90" y="260" font-size="24" fill="#496171" text-anchor="start" font-weight="500">留下的订单（单）</text>
+<path d="M210 298 L1320 298" stroke="#CCD7D6" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="174" y="307" font-size="25" fill="#496171" text-anchor="end" font-weight="500">108</text>
+<path d="M210 418 L1320 418" stroke="#CCD7D6" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="174" y="427" font-size="25" fill="#496171" text-anchor="end" font-weight="500">96</text>
+<path d="M210 478 L1320 478" stroke="#132E39" stroke-width="3" stroke-dasharray="none"/>
+<text x="174" y="487" font-size="25" fill="#496171" text-anchor="end" font-weight="500">90</text>
+<path d="M210 538 L1320 538" stroke="#CCD7D6" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="174" y="547" font-size="25" fill="#496171" text-anchor="end" font-weight="500">84</text>
+<path d="M210 658 L1320 658" stroke="#CCD7D6" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="174" y="667" font-size="25" fill="#496171" text-anchor="end" font-weight="500">72</text>
+<text x="210" y="708" font-size="25" fill="#496171" text-anchor="middle" font-weight="500">10%</text>
+<text x="395" y="708" font-size="25" fill="#496171" text-anchor="middle" font-weight="500">15%</text>
+<text x="580" y="708" font-size="25" fill="#496171" text-anchor="middle" font-weight="500">20%</text>
+<text x="765" y="708" font-size="25" fill="#496171" text-anchor="middle" font-weight="500">25%</text>
+<text x="950" y="708" font-size="25" fill="#496171" text-anchor="middle" font-weight="500">30%</text>
+<text x="1135" y="708" font-size="25" fill="#496171" text-anchor="middle" font-weight="500">35%</text>
+<text x="1320" y="708" font-size="25" fill="#496171" text-anchor="middle" font-weight="500">40%</text>
+<text x="1510" y="708" font-size="24" fill="#496171" text-anchor="end" font-weight="500">乙退货率</text>
+<text x="1350" y="488" font-size="28" fill="#132E39" text-anchor="start" font-weight="700">甲  90 单</text>
+<path d="M210 298.0 L1320 658.0" stroke="#B8401A" stroke-width="6" stroke-dasharray="none"/>
+<path d="M765 478 L765 662" stroke="#B8401A" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="765" cy="478" r="13" stroke="white" stroke-width="4" fill="#B8401A"/>
+<text x="789" y="462" font-size="26" fill="#B8401A" text-anchor="start" font-weight="700">追平</text>
+<path d="M950 538 L950 662" stroke="#B8401A" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="950" cy="538" r="13" stroke="white" stroke-width="4" fill="#B8401A"/>
+<text x="974" y="522" font-size="26" fill="#B8401A" text-anchor="start" font-weight="700">当前</text>
+<text x="1350" y="666" font-size="26" fill="#B8401A" text-anchor="start" font-weight="700">乙</text>
+<path d="M88 774 L1512 774" stroke="#CCD7D6" stroke-width="2" stroke-dasharray="none"/>
+<text x="88" y="841" font-size="26" fill="#496171" text-anchor="start" font-weight="500">甲固定留下 90 单，乙固定支付 120 单。乙最多可退 30 单，比当前少退 6 单，退货率需降低 5 个百分点。</text>
+</svg>

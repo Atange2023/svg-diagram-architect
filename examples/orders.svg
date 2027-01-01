@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="orders-t orders-d" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><title id="orders-t">乙比甲多卖了 20 单，退货后却少留下 6 单</title><desc id="orders-d">甲退货 10 单，剩 90 单。乙退货 36 单，剩 84 单。</desc><rect width="1600" height="900" fill="#FBFAF6"/>
+<text x="88" y="78" font-size="24" fill="#B8401A" text-anchor="start" font-weight="700">投放复盘   /   订单质量</text>
+<text x="1512" y="78" font-size="23" fill="#496171" text-anchor="end" font-weight="500">教学假设     01 / 02</text>
+<text x="84" y="166" font-size="54" fill="#132E39" text-anchor="start" font-weight="700">乙比甲多卖了 20 单，退货后却少留下 6 单</text>
+<path d="M88 208 L1512 208" stroke="#CCD7D6" stroke-width="2" stroke-dasharray="none"/>
+<text x="368" y="275" font-size="28" fill="#496171" text-anchor="middle" font-weight="500">支付订单</text>
+<path d="M368 308 L368 720" stroke="#CCD7D6" stroke-width="2" stroke-dasharray="5 8"/>
+<text x="1232" y="275" font-size="28" fill="#496171" text-anchor="middle" font-weight="500">扣除退货后</text>
+<path d="M1232 308 L1232 720" stroke="#CCD7D6" stroke-width="2" stroke-dasharray="5 8"/>
+<path d="M368 522 L1232 612" stroke="#132E39" stroke-width="7" stroke-dasharray="none"/>
+<circle cx="368" cy="522" r="13" stroke="white" stroke-width="4" fill="#132E39"/>
+<circle cx="1232" cy="612" r="13" stroke="white" stroke-width="4" fill="#132E39"/>
+<text x="330" y="535" font-size="38" fill="#132E39" text-anchor="end" font-weight="700">甲   100 单</text>
+<text x="1270" y="625" font-size="38" fill="#132E39" text-anchor="start" font-weight="700">甲   90 单</text>
+<text x="770" y="630" font-size="28" fill="#132E39" text-anchor="middle" font-weight="600">退货 10 单（10%）</text>
+<path d="M368 342 L1232 666" stroke="#B8401A" stroke-width="7" stroke-dasharray="none"/>
+<circle cx="368" cy="342" r="13" stroke="white" stroke-width="4" fill="#B8401A"/>
+<circle cx="1232" cy="666" r="13" stroke="white" stroke-width="4" fill="#B8401A"/>
+<text x="330" y="355" font-size="38" fill="#B8401A" text-anchor="end" font-weight="700">乙   120 单</text>
+<text x="1270" y="679" font-size="38" fill="#B8401A" text-anchor="start" font-weight="700">乙   84 单</text>
+<text x="770" y="394" font-size="28" fill="#B8401A" text-anchor="middle" font-weight="600">退货 36 单（30%）</text>
+<path d="M88 774 L1512 774" stroke="#CCD7D6" stroke-width="2" stroke-dasharray="none"/>
+<text x="88" y="841" font-size="26" fill="#496171" text-anchor="start" font-weight="500">两组采用相同的退货观察期。每单只计一次，整单退货才扣除。留下的订单数不能直接代表净利润。</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="t d"><title id="t">AI 能执行的动作，哪些应该被放行？</title><desc id="d">系统能力构成外框，授权与可控后果构成两个相交区域。仅交集可放行。用途、接收方或组合效果改变时重新判断。</desc><rect width="1920" height="1080" fill="#FAF8F1"/>
+<text x="66" y="55" font-size="24" fill="#006F60" text-anchor="start" font-weight="650">AI 安全与风控     /     从个人隐私到多智能体协作</text>
+<text x="1854" y="55" font-size="23" fill="#405C62" text-anchor="end" font-weight="550">治理模型     ·     2027.01</text>
+<text x="62" y="139" font-size="64" fill="#112F39" text-anchor="start" font-weight="750">AI 能执行的动作，哪些应该被放行？</text>
+<text x="66" y="199" font-size="30" fill="#405C62" text-anchor="start" font-weight="500">授权决定 AI 可以替谁做什么，风险评估还要追问：当多个行动叠加，谁可能在不知情的情况下受到伤害？</text>
+<rect x="64" y="241" width="1160" height="560" fill="#E8EEEA" rx="24"/>
+<text x="98" y="293" font-size="28" fill="#112F39" text-anchor="start" font-weight="650">能力边界    /    系统现在能做的一切</text>
+<text x="1190" y="291" font-size="23" fill="#405C62" text-anchor="end" font-weight="550">假设场景：员工匿名调查</text>
+<defs><clipPath id="a"><ellipse cx="444" cy="547" rx="343" ry="209"/></clipPath></defs><ellipse cx="444" cy="547" rx="343" ry="209" fill="#FCE4D1" stroke="#B75430" stroke-width="2"/><ellipse cx="844" cy="547" rx="343" ry="209" fill="#DCE9F4" stroke="#38648E" stroke-width="2"/><ellipse cx="844" cy="547" rx="343" ry="209" fill="#006455" clip-path="url(#a)"/>
+<text x="338" y="448" font-size="36" fill="#AF361D" text-anchor="middle" font-weight="700">授权范围</text>
+<text x="338" y="495" font-size="27" fill="#112F39" text-anchor="middle" font-weight="600">准许按部门汇总</text>
+<text x="317" y="555" font-size="27" fill="#112F39" text-anchor="middle" font-weight="500">某部门只有一人</text>
+<text x="317" y="596" font-size="25" fill="#112F39" text-anchor="middle" font-weight="500">公开均值就暴露了本人</text>
+<text x="337" y="665" font-size="25" fill="#AF361D" text-anchor="middle" font-weight="650">暂停发布，合并小组</text>
+<text x="950" y="448" font-size="36" fill="#285783" text-anchor="middle" font-weight="700">识别风险可控</text>
+<text x="956" y="495" font-size="26" fill="#112F39" text-anchor="middle" font-weight="600">假设无法还原个人回答</text>
+<text x="966" y="555" font-size="26" fill="#112F39" text-anchor="middle" font-weight="500">把汇总结果用来训练</text>
+<text x="966" y="596" font-size="25" fill="#112F39" text-anchor="middle" font-weight="500">超出约定的调查用途</text>
+<text x="945" y="665" font-size="25" fill="#285783" text-anchor="middle" font-weight="650">拒绝复用，另核依据</text>
+<text x="644" y="492" font-size="25" fill="#C0F1D9" text-anchor="middle" font-weight="600">两者同时成立</text>
+<text x="644" y="558" font-size="49" fill="#FAF8F1" text-anchor="middle" font-weight="750">放行</text>
+<text x="644" y="608" font-size="24" fill="#FAF8F1" text-anchor="middle" font-weight="550">仅按原用途</text>
+<text x="644" y="644" font-size="23" fill="#FAF8F1" text-anchor="middle" font-weight="550">发低风险汇总</text>
+<text x="1268" y="288" font-size="32" fill="#112F39" text-anchor="start" font-weight="700">哪些变化会让原判断失效？</text>
+<text x="1268" y="361" font-size="23" fill="#006F60" text-anchor="start" font-weight="700">01</text>
+<text x="1326" y="361" font-size="30" fill="#112F39" text-anchor="start" font-weight="700">用途变了</text>
+<text x="1326" y="406" font-size="25" fill="#405C62" text-anchor="start" font-weight="500">从回答问题到改进模型</text>
+<text x="1326" y="446" font-size="24" fill="#006F60" text-anchor="start" font-weight="600">检查新用途的依据，限制留存。</text>
+<path d="M1268 473H1854" fill="none" stroke="#BDCBC7" stroke-width="2" opacity="1"/>
+<text x="1268" y="515" font-size="23" fill="#006F60" text-anchor="start" font-weight="700">02</text>
+<text x="1326" y="515" font-size="30" fill="#112F39" text-anchor="start" font-weight="700">接收者变了</text>
+<text x="1326" y="560" font-size="25" fill="#405C62" text-anchor="start" font-weight="500">从内部助手到外部工具</text>
+<text x="1326" y="600" font-size="24" fill="#006F60" text-anchor="start" font-weight="600">逐项核准字段，限制再转交。</text>
+<path d="M1268 627H1854" fill="none" stroke="#BDCBC7" stroke-width="2" opacity="1"/>
+<text x="1268" y="669" font-size="23" fill="#006F60" text-anchor="start" font-weight="700">03</text>
+<text x="1326" y="669" font-size="30" fill="#112F39" text-anchor="start" font-weight="700">合起来能推断更多</text>
+<text x="1326" y="714" font-size="25" fill="#405C62" text-anchor="start" font-weight="500">代理甲发十人均值，乙发其中九人均值</text>
+<text x="1326" y="754" font-size="24" fill="#006F60" text-anchor="start" font-weight="600">两个总分相减，就能得出第十人的分数。</text>
+<text x="1326" y="792" font-size="24" fill="#006F60" text-anchor="start" font-weight="600">发布前要合并检查历史记录。</text>
+<rect x="0" y="835" width="1920" height="245" fill="#112F39" rx="0"/>
+<text x="66" y="886" font-size="30" fill="#FAF8F1" text-anchor="start" font-weight="650">三起争议，三个验收问题</text>
+<text x="1854" y="884" font-size="22" fill="#BED4D4" text-anchor="end" font-weight="500">公开事件提供检验线索，上方案例为推演。</text>
+<text x="66" y="943" font-size="26" fill="#86E2C9" text-anchor="start" font-weight="650">Google   /   Antigravity CLI</text>
+<text x="66" y="988" font-size="25" fill="#CEDDDD" text-anchor="start" font-weight="500">关闭后过滤提示词等内容，仍发事件</text>
+<text x="66" y="1036" font-size="27" fill="#FAF8F1" text-anchor="start" font-weight="650">用户能否看清哪些字段仍会发出？</text>
+<text x="676" y="943" font-size="26" fill="#86E2C9" text-anchor="start" font-weight="650">OpenAI   /   Codex</text>
+<text x="676" y="988" font-size="25" fill="#CEDDDD" text-anchor="start" font-weight="500">分析开关曾失效，代码改动仍被上传</text>
+<text x="676" y="1036" font-size="27" fill="#FAF8F1" text-anchor="start" font-weight="650">关闭后，实际发送路径是否被阻断？</text>
+<path d="M638 915v133" fill="none" stroke="#516E74" stroke-width="2" opacity="1"/>
+<text x="1286" y="943" font-size="26" fill="#86E2C9" text-anchor="start" font-weight="650">Anthropic   /   Claude</text>
+<text x="1286" y="988" font-size="25" fill="#CEDDDD" text-anchor="start" font-weight="500">误向反欺诈服务商发送对话标题</text>
+<text x="1286" y="1036" font-size="27" fill="#FAF8F1" text-anchor="start" font-weight="650">接收方完成任务真的需要标题吗？</text>
+<path d="M1248 915v133" fill="none" stroke="#516E74" stroke-width="2" opacity="1"/></svg>

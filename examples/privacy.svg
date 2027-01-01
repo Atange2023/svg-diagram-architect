@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="title desc" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><title id="title">用户按任务理解授权，系统按用途分发数据</title><desc id="desc">同一工作现场可产生任务、遥测、分析与风控四类数据流。Google 的开关限制内容，OpenAI 的分析开关失效，Anthropic 向第三方误发标题。判断隐私边界需同时审查具体字段、用途、接收方和条件。</desc>
+<defs><radialGradient id="sky"><stop stop-color="#163952"/><stop offset="1" stop-color="#081522"/></radialGradient><linearGradient id="glass" x2="1" y2=".35"><stop stop-color="#5788ad" stop-opacity=".33"/><stop offset=".54" stop-color="#a6d6ef" stop-opacity=".07"/><stop offset="1" stop-color="#91bedc" stop-opacity=".32"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#badcff" opacity=".16"/></pattern></defs><rect width="1920" height="1080" fill="#081522"/><ellipse cx="649" cy="541" rx="665" ry="440" fill="url(#sky)"/><rect x="44" y="225" width="1064" height="620" fill="url(#grid)"/>
+<text x="74" y="62" font-size="23" fill="#66E5C3" font-weight="650" text-anchor="start">AI   /   隐私与信任      +      机制分析</text>
+<text x="1846" y="62" font-size="23" fill="#AEC4D5" font-weight="550" text-anchor="end">2026.12     —     2027.01.01</text>
+<text x="70" y="148" font-size="66" fill="#F0F5F3" font-weight="720" text-anchor="start">用户按任务理解授权，系统按用途分发数据</text>
+<text x="74" y="205" font-size="30" fill="#AEC4D5" font-weight="500" text-anchor="start">“帮我处理这份材料”只表达了任务意图。哪些内容能发给谁、还能用来做什么，需要另行判断。</text>
+<path d="M74 238H1846" stroke="#385064" stroke-width="2" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="76" y="313" font-size="28" fill="#66E5C3" font-weight="650" text-anchor="start">用户看到的任务</text>
+<text x="76" y="364" font-size="34" fill="#F0F5F3" font-weight="650" text-anchor="start">“帮我总结这份材料”</text>
+<path d="M95 427h100l30 30v125h-130Z" stroke="#7b9eb1" stroke-width="2" fill="#19354b" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M121 447h100l30 30v125h-130Z" stroke="#7b9eb1" stroke-width="2" fill="#19354b" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M147 467h100l30 30v125h-130Z" stroke="#F0F5F3" stroke-width="2" fill="#CDE2EB" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M247 467v30h30" stroke="#091624" stroke-width="2" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M165 515h65" stroke="#006559" stroke-width="8" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M165 534h92" stroke="#496678" stroke-width="4" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M165 553h82" stroke="#496678" stroke-width="4" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M165 572h94" stroke="#496678" stroke-width="4" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M165 591h54" stroke="#496678" stroke-width="4" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="76" y="700" font-size="27" fill="#F0F5F3" font-weight="600" text-anchor="start">任务所需的访问</text>
+<text x="76" y="744" font-size="24" fill="#AEC4D5" font-weight="500" text-anchor="start">读取原文、理解上下文</text>
+<text x="76" y="787" font-size="24" fill="#AEC4D5" font-weight="500" text-anchor="start">由此还可能产生标题、</text>
+<text x="76" y="822" font-size="24" fill="#AEC4D5" font-weight="500" text-anchor="start">修改记录和操作事件。</text>
+<path d="M277 542H650" stroke="#F0F5F3" stroke-width="44" fill="none" opacity="0.08" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M277 542H650" stroke="#F0F5F3" stroke-width="24" fill="none" opacity="0.08" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M277 542H650" stroke="#F0F5F3" stroke-width="9" fill="none" opacity="0.96" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M390 531l16 11-16 11" stroke="#F0F5F3" stroke-width="4" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="382" y="512" font-size="22" fill="#F0F5F3" font-weight="550" text-anchor="middle">任务输入</text>
+<path d="M437 752L656 297L878 752Z" stroke="#B0D8EA" stroke-width="2.6" fill="url(#glass)" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M656 297L707 280L930 730L878 752Z" stroke="#92b8d0" stroke-width="2" fill="url(#glass)" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M437 752L488 730H930L878 752Z" stroke="#7ba3ba" stroke-width="1.5" fill="url(#glass)" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M488 730L707 280" stroke="#91c1e2" stroke-width="1.5" fill="none" opacity="0.5" stroke-dasharray="6 7" stroke-linejoin="round"/>
+<text x="654" y="666" font-size="34" fill="#F0F5F3" font-weight="700" text-anchor="middle">工作现场</text>
+<text x="654" y="707" font-size="23" fill="#AEC4D5" font-weight="500" text-anchor="middle">同一操作，多种用途</text>
+<path d="M650 542L743 477L1104 310H1140" stroke="#66E5C3" stroke-width="26" fill="none" opacity="0.095" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M650 542L743 477L1104 310H1140" stroke="#66E5C3" stroke-width="13" fill="none" opacity="0.095" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M650 542L743 477L1104 310H1140" stroke="#66E5C3" stroke-width="5" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M1134 301l17 9-17 9Z" stroke="#66E5C3" stroke-width="1" fill="#66E5C3" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="743" cy="477" r="5" fill="#66E5C3" opacity="1"/>
+<text x="1180" y="318" font-size="30" fill="#66E5C3" font-weight="700" text-anchor="start">完成任务</text>
+<text x="1846" y="317" font-size="25" fill="#F0F5F3" font-weight="600" text-anchor="end">模型服务  →  用户</text>
+<text x="1180" y="361" font-size="25" fill="#F0F5F3" font-weight="500" text-anchor="start">原文用于生成摘要，结果返回给请求者。</text>
+<text x="1180" y="399" font-size="24" fill="#AEC4D5" font-weight="500" text-anchor="start">若取消这次读取，摘要就无法生成。</text>
+<path d="M1180 424H1846" stroke="#30475b" stroke-width="1.5" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M650 542L766 518L1104 457H1140" stroke="#81BFFE" stroke-width="26" fill="none" opacity="0.095" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M650 542L766 518L1104 457H1140" stroke="#81BFFE" stroke-width="13" fill="none" opacity="0.095" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M650 542L766 518L1104 457H1140" stroke="#81BFFE" stroke-width="5" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M1134 448l17 9-17 9Z" stroke="#81BFFE" stroke-width="1" fill="#81BFFE" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="766" cy="518" r="5" fill="#81BFFE" opacity="1"/>
+<text x="1180" y="465" font-size="30" fill="#81BFFE" font-weight="700" text-anchor="start">运行遥测</text>
+<text x="1846" y="464" font-size="25" fill="#F0F5F3" font-weight="600" text-anchor="end">Google   /   Antigravity CLI    [1]</text>
+<text x="1180" y="508" font-size="25" fill="#F0F5F3" font-weight="500" text-anchor="start">关闭遥测后，客户端仍发送运行事件。</text>
+<text x="1180" y="546" font-size="24" fill="#AEC4D5" font-weight="500" text-anchor="start">维护者称，上传前会去掉提示词和模型回答。</text>
+<path d="M1180 571H1846" stroke="#30475b" stroke-width="1.5" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M650 542L794 574L1104 604H1140" stroke="#FFC874" stroke-width="26" fill="none" opacity="0.095" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M650 542L794 574L1104 604H1140" stroke="#FFC874" stroke-width="13" fill="none" opacity="0.095" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M650 542L794 574L1104 604H1140" stroke="#FFC874" stroke-width="5" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M1134 595l17 9-17 9Z" stroke="#FFC874" stroke-width="1" fill="#FFC874" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="794" cy="574" r="5" fill="#FFC874" opacity="1"/>
+<text x="1180" y="612" font-size="30" fill="#FFC874" font-weight="700" text-anchor="start">产品分析</text>
+<text x="1846" y="611" font-size="25" fill="#F0F5F3" font-weight="600" text-anchor="end">OpenAI   /   Codex 桌面端    [2]</text>
+<text x="1180" y="655" font-size="25" fill="#F0F5F3" font-weight="500" text-anchor="start">用户已关闭分析，本地代码改动仍被上传。</text>
+<text x="1180" y="693" font-size="24" fill="#AEC4D5" font-weight="500" text-anchor="start">公司承认缺陷并停用功能，称未用于训练。</text>
+<path d="M1180 718H1846" stroke="#30475b" stroke-width="1.5" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M650 542L819 628L1104 751H1140" stroke="#FF947F" stroke-width="26" fill="none" opacity="0.095" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M650 542L819 628L1104 751H1140" stroke="#FF947F" stroke-width="13" fill="none" opacity="0.095" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M650 542L819 628L1104 751H1140" stroke="#FF947F" stroke-width="5" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M1134 742l17 9-17 9Z" stroke="#FF947F" stroke-width="1" fill="#FF947F" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="819" cy="628" r="5" fill="#FF947F" opacity="1"/>
+<text x="1180" y="759" font-size="30" fill="#FF947F" font-weight="700" text-anchor="start">反欺诈</text>
+<text x="1846" y="758" font-size="25" fill="#F0F5F3" font-weight="600" text-anchor="end">Anthropic   →   Sift    [3]</text>
+<text x="1180" y="802" font-size="25" fill="#F0F5F3" font-weight="500" text-anchor="start">第三方收到对话标题，标题可能含用户原话。</text>
+<text x="1180" y="840" font-size="24" fill="#AEC4D5" font-weight="500" text-anchor="start">公司确认误传，称未共享完整对话，正清理数据。</text>
+<circle cx="650" cy="542" r="29" fill="#F0F5F3" opacity="0.1"/>
+<circle cx="650" cy="542" r="15" fill="#F0F5F3" opacity="0.34"/>
+<circle cx="650" cy="542" r="8" fill="#F0F5F3" opacity="1"/>
+<text x="917" y="294" font-size="22" fill="#66E5C3" font-weight="600" text-anchor="start">任务范围内</text>
+<text x="922" y="437" font-size="22" fill="#81BFFE" font-weight="600" text-anchor="start">过滤内容</text>
+<text x="920" y="562" font-size="22" fill="#FFC874" font-weight="600" text-anchor="start">开关失效</text>
+<text x="937" y="775" font-size="22" fill="#FF947F" font-weight="600" text-anchor="start">误传标题</text>
+<path d="M74 867H1846" stroke="#557189" stroke-width="2" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="74" y="919" font-size="24" fill="#66E5C3" font-weight="650" text-anchor="start">同一标题  /  假设示例</text>
+<text x="74" y="976" font-size="36" fill="#F0F5F3" font-weight="700" text-anchor="start">「裁员补偿谈判」</text>
+<text x="485" y="921" font-size="28" fill="#66E5C3" font-weight="600" text-anchor="start">显示给本人，方便找回对话</text>
+<text x="485" y="975" font-size="28" fill="#FF947F" font-weight="600" text-anchor="start">发给反欺诈商，可能暴露谈话主题</text>
+<path d="M381 956H415V911H463M415 956V966H463" stroke="#AEC4D5" stroke-width="2" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M1068 902V989" stroke="#557189" stroke-width="2" fill="none" opacity="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="1112" y="922" font-size="25" fill="#AEC4D5" font-weight="500" text-anchor="start">判断一次传输是否合理，要一起问</text>
+<text x="1112" y="976" font-size="32" fill="#F0F5F3" font-weight="650" text-anchor="start">发什么  ×  给谁  ×  做什么  ×  在什么条件下</text>
+<text x="74" y="1044" font-size="20" fill="#AEC4D5" font-weight="500" text-anchor="start">跨产品机制示意，非同一次请求的实测链路。线条不代表数据量。</text>
+<text x="1846" y="1044" font-size="20" fill="#AEC4D5" font-weight="500" text-anchor="end">[1] Antigravity CLI #2476     [2] Mooth / Axios     [3] Claude Help Center #19350237</text></svg>
