@@ -1,0 +1,545 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="t d" font-family="PingFang SC,Microsoft YaHei,sans-serif"><title id="t">财富从哪里来？把三个人未能独自实现的愿望连起来</title><desc id="d">教师给店长诊断，店长给内训师一个获准的实践场景，内训师向教师提供独立复测证据。三方各有所得才值得继续。</desc><defs>
+<radialGradient id="bg" cx="70%" cy="48%" r="68%"><stop stop-color="#164253"/><stop offset=".57" stop-color="#0a2032"/><stop offset="1" stop-color="#061420"/></radialGradient>
+<radialGradient id="shine" cx="31%" cy="21%" r="46%"><stop stop-color="white" stop-opacity=".44"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="field"><rect x="785" y="0" width="1135" height="945"/></clipPath>
+<clipPath id="sphere"><circle r="99"/></clipPath>
+<radialGradient id="r0" cx="50%" cy="50%"><stop stop-color="#143349"/><stop offset=".68" stop-color="#0B2334"/><stop offset=".94" stop-color="#F6CE8C" stop-opacity=".45"/><stop offset="1" stop-color="#F6CE8C"/></radialGradient>
+<radialGradient id="r1" cx="50%" cy="50%"><stop stop-color="#143349"/><stop offset=".68" stop-color="#0B2334"/><stop offset=".94" stop-color="#81EEE0" stop-opacity=".45"/><stop offset="1" stop-color="#81EEE0"/></radialGradient>
+<radialGradient id="r2" cx="50%" cy="50%"><stop stop-color="#143349"/><stop offset=".68" stop-color="#0B2334"/><stop offset=".94" stop-color="#FFAC93" stop-opacity=".45"/><stop offset="1" stop-color="#FFAC93"/></radialGradient>
+<radialGradient id="r3" cx="50%" cy="50%"><stop stop-color="#143349"/><stop offset=".68" stop-color="#0B2334"/><stop offset=".94" stop-color="#B1D3FF" stop-opacity=".45"/><stop offset="1" stop-color="#B1D3FF"/></radialGradient>
+<g id="b0_0">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r0)" stroke="#F6CE8C" stroke-width="1" opacity="1"/>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#F6CE8C" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b1_0">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r1)" stroke="#81EEE0" stroke-width="1" opacity="1"/>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#81EEE0" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b2_0">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r2)" stroke="#FFAC93" stroke-width="1" opacity="1"/>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#FFAC93" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b3_0">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r3)" stroke="#B1D3FF" stroke-width="1" opacity="1"/>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#B1D3FF" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b0_1">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r0)" stroke="#F6CE8C" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_0" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_0" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_0" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_0" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_0" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_0" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b1_0" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#F6CE8C" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b1_1">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r1)" stroke="#81EEE0" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_0" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_0" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_0" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_0" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_0" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_0" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b0_0" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#81EEE0" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b2_1">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r2)" stroke="#FFAC93" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_0" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_0" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_0" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_0" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_0" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_0" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b1_0" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#FFAC93" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b3_1">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r3)" stroke="#B1D3FF" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_0" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_0" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_0" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_0" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_0" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_0" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b1_0" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#B1D3FF" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b0_2">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r0)" stroke="#F6CE8C" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_1" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_1" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_1" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_1" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b1_1" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#F6CE8C" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b1_2">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r1)" stroke="#81EEE0" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_1" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_1" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_1" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_1" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b0_1" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#81EEE0" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b2_2">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r2)" stroke="#FFAC93" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_1" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_1" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_1" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_1" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b1_1" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#FFAC93" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b3_2">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r3)" stroke="#B1D3FF" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_1" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_1" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_1" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_1" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b1_1" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#B1D3FF" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b0_3">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r0)" stroke="#F6CE8C" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_1" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_1" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_1" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_1" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b1_2" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#F6CE8C" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b1_3">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r1)" stroke="#81EEE0" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_1" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_1" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_1" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_1" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b0_2" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#81EEE0" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b2_3">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r2)" stroke="#FFAC93" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_1" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_1" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_1" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_1" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b1_2" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#FFAC93" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+<g id="b3_3">
+<circle cx="0" cy="0" r="100" fill="#0A1F2B" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="100" fill="url(#r3)" stroke="#B1D3FF" stroke-width="1" opacity="1"/>
+<g clip-path="url(#sphere)">
+<path d="M-120 -30 Q0 -70 120 -214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -214 Q0 -70 120 -30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 31 Q0 -35 120 -153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -153 Q0 -35 120 31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 92 Q0 0 120 -92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -92 Q0 0 120 92" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 153 Q0 35 120 -31" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 -31 Q0 35 120 153" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 214 Q0 70 120 30" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<path d="M-120 30 Q0 70 120 214" stroke="#F6CE8C" stroke-width="0.72" opacity="0.79" fill="none"/>
+<use xlink:href="#b2_0" transform="translate(81.0 0.0) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(4.9598195365467806e-15 81.0) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.499999999999986 70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-70.14805770653953 40.49999999999999) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(-81.0 9.919639073093561e-15) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(-70.14805770653955 -40.49999999999998) scale(0.05)"/>
+<use xlink:href="#b2_0" transform="translate(-40.500000000000036 -70.1480577065395) scale(0.07)"/>
+<use xlink:href="#b3_0" transform="translate(-1.487945860964034e-14 -81.0) scale(0.05)"/>
+<use xlink:href="#b0_0" transform="translate(40.50000000000001 -70.14805770653953) scale(0.07)"/>
+<use xlink:href="#b1_0" transform="translate(70.1480577065395 -40.500000000000036) scale(0.05)"/>
+<use xlink:href="#b1_1" transform="translate(27.000000000000007 -46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(54.0 0.0) scale(0.19)"/>
+<use xlink:href="#b2_1" transform="translate(27.000000000000007 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b0_1" transform="translate(-27.00000000000001 46.76537180435968) scale(0.19)"/>
+<use xlink:href="#b1_1" transform="translate(-54.0 6.6130927153957075e-15) scale(0.19)"/>
+<use xlink:href="#b3_1" transform="translate(-26.99999999999998 -46.765371804359695) scale(0.19)"/>
+<use xlink:href="#b1_2" transform="translate(0 0) scale(0.32)"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="url(#shine)" stroke="none" stroke-width="0" opacity="1"/>
+<circle cx="0" cy="0" r="94" fill="none" stroke="#B1D3FF" stroke-width="0.65" opacity="0.65"/>
+<path d="M-84 -23 A87 87 0 0 1 -24 -84" stroke="#F7F3E9" stroke-width="1.5" opacity="0.82" fill="none"/>
+</g>
+</defs><rect width="1920" height="1080" fill="url(#bg)"/>
+<text x="74" y="68" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="25" font-weight="600" fill="#F6CE8C">因陀罗网   /   财富练习之二</text>
+<text x="1840" y="68" font-family="PingFang SC, sans-serif" text-anchor="end" font-size="24" font-weight="500" fill="#BCD4DC">AI 协同实验    ·    假设案例</text>
+<text x="70" y="158" font-family="Songti SC,serif" text-anchor="start" font-size="68" font-weight="700" fill="#F7F3E9">我给你所需，回报一定要来自你吗？</text>
+<text x="74" y="222" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="28" font-weight="500" fill="#BCD4DC">一位老师想验证方法，一位店长想减少返工，一位内训师想获得实战机会。三个人都缺一样东西，也都握有别人的答案。</text>
+<path d="M74 258H1846" stroke="#BCD4DC" stroke-width="1" opacity="0.5" fill="none"/>
+<path d="M504 585 L552 532 L600 585 Z" stroke="#BCD4DC" stroke-width="1" opacity="0.14" fill="none"/>
+<path d="M456 614 L552 508 L648 614 Z" stroke="#BCD4DC" stroke-width="1" opacity="0.14" fill="none"/>
+<path d="M408 643 L552 484 L696 643 Z" stroke="#BCD4DC" stroke-width="1" opacity="0.14" fill="none"/>
+<path d="M360 672 L552 460 L744 672 Z" stroke="#BCD4DC" stroke-width="1" opacity="0.14" fill="none"/>
+<path d="M312 701 L552 436 L792 701 Z" stroke="#BCD4DC" stroke-width="1" opacity="0.14" fill="none"/>
+<path d="M493 458L276 710" stroke="#F6CE8C" stroke-width="4" opacity="1" fill="none"/>
+<path d="M276 710l2.8838861753983838 -17.767475918862143" stroke="#F6CE8C" stroke-width="4" opacity="1" fill="none"/>
+<path d="M276 710l17.1426248923978 -5.489117579223754" stroke="#F6CE8C" stroke-width="4" opacity="1" fill="none"/>
+<path d="M310 773L797 773" stroke="#81EEE0" stroke-width="4" opacity="1" fill="none"/>
+<path d="M797 773l-15.345441397071102 9.408370120751865" stroke="#81EEE0" stroke-width="4" opacity="1" fill="none"/>
+<path d="M797 773l-15.345441397071102 -9.408370120751865" stroke="#81EEE0" stroke-width="4" opacity="1" fill="none"/>
+<path d="M827 707L612 458" stroke="#FFAC93" stroke-width="4" opacity="1" fill="none"/>
+<path d="M612 458l17.149984896916802 5.4660788537603056" stroke="#FFAC93" stroke-width="4" opacity="1" fill="none"/>
+<path d="M612 458l2.907756926601336 17.763584932546753" stroke="#FFAC93" stroke-width="4" opacity="1" fill="none"/>
+<use xlink:href="#b0_3" transform="translate(552 397) scale(0.69)"/>
+<use xlink:href="#b1_3" transform="translate(226 773) scale(0.69)"/>
+<use xlink:href="#b2_3" transform="translate(878 773) scale(0.69)"/>
+<text x="552" y="305" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="28" font-weight="650" fill="#F6CE8C">你  /  教师</text>
+<text x="226" y="887" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="31" font-weight="650" fill="#81EEE0">店长</text>
+<text x="226" y="928" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="24" font-weight="500" fill="#BCD4DC">获得交接诊断</text>
+<text x="878" y="887" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="31" font-weight="650" fill="#FFAC93">内训师</text>
+<text x="878" y="928" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="24" font-weight="500" fill="#BCD4DC">获得带教实践</text>
+<text x="658" y="380" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="23" font-weight="500" fill="#BCD4DC">获得独立复测结果</text>
+<text x="255" y="525" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="27" font-weight="650" fill="#F6CE8C">教一种方法</text>
+<text x="255" y="564" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="22" font-weight="500" fill="#BCD4DC">找出漏交的条件</text>
+<text x="850" y="525" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="27" font-weight="650" fill="#FFAC93">交一份证据</text>
+<text x="850" y="564" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="22" font-weight="500" fill="#BCD4DC">换人试教，报告成败</text>
+<text x="552" y="831" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="27" font-weight="650" fill="#81EEE0">开放一个练习现场</text>
+<text x="552" y="870" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="22" font-weight="500" fill="#BCD4DC">只用获准的脱敏案例</text>
+<text x="552" y="606" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="35" font-weight="650" fill="#F7F3E9">三方互惠</text>
+<text x="552" y="652" font-family="PingFang SC, sans-serif" text-anchor="middle" font-size="23" font-weight="500" fill="#BCD4DC">各自决定是否值得</text>
+<path d="M1053 300V920" stroke="#BCD4DC" stroke-width="1" opacity="0.5" fill="none"/>
+<text x="1112" y="346" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="30" font-weight="650" fill="#F6CE8C">向内求  /  找出真正想换的东西</text>
+<text x="1112" y="396" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="25" font-weight="500" fill="#F7F3E9">如果这次不收钱，你最想得到什么？</text>
+<text x="1112" y="436" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="25" font-weight="500" fill="#BCD4DC">请 AI 追问：是认可、自由时间，还是反证？</text>
+<text x="1112" y="505" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="30" font-weight="650" fill="#F6CE8C">以心印心  /  让对方改写你的理解</text>
+<text x="1112" y="555" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="25" font-weight="500" fill="#F7F3E9">先复述对方的难处、代价和不能接受的事。</text>
+<text x="1112" y="595" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="25" font-weight="500" fill="#BCD4DC">得到纠正后再提方案，允许随时退出。</text>
+<text x="1112" y="664" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="30" font-weight="650" fill="#F6CE8C">借网成事  /  找到缺席的第三人</text>
+<text x="1112" y="714" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="25" font-weight="500" fill="#F7F3E9">让 AI 对照三方各自愿给、所求和底线。</text>
+<text x="1112" y="754" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="25" font-weight="500" fill="#BCD4DC">三人都确认，再试一次小规模协作。</text>
+<text x="1112" y="823" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="30" font-weight="650" fill="#F6CE8C">再看财富  /  兑现后还剩下什么</text>
+<text x="1112" y="873" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="25" font-weight="500" fill="#F7F3E9">店长少返工了吗？内训师能独立带教吗？</text>
+<text x="1112" y="913" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="25" font-weight="500" fill="#BCD4DC">你的方法经得起复测吗？算上时间再判断。</text>
+<path d="M74 962H1846" stroke="#BCD4DC" stroke-width="1" opacity="0.5" fill="none"/>
+<text x="74" y="1028" font-family="PingFang SC, sans-serif" text-anchor="start" font-size="30" font-weight="600" fill="#81EEE0">若一方付出过多，就重新分工、补偿或停止。能否再合作，看三方事后是否仍愿意选择这次交换。</text></svg>
